@@ -4,7 +4,7 @@ import Home from "./pages/Home";
 import Lenis from 'lenis';
 import ProductsBorn from "./pages/ProductsBorn"; 
 import ConnectedEnterprise from './pages/ConnectedEnterprise';
-
+import ProjectDeepBlue from './pages/ProjectDeepBlue';
 function App() {
   useEffect(() => {
 
@@ -34,6 +34,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/products-born-in-innext" element={<ProductsBorn />} />
         <Route path="/connected-enterprise" element={<ConnectedEnterprise />} />
+        <Route path="/project-deep-blue" element={<ProjectDeepBlue />} />
       </Routes>
     </Router>
   );

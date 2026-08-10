@@ -1,8 +1,6 @@
-/* src/sections/ConnectedEnterprise/OutcomesSection/OutcomesSection.css */
 
 .outcomes-section {
     width: 100%;
-    /* FIX 1: Padding kam ki taaki section unnecessarily huge na lage */
     padding: 50px 0 60px; 
     background: transparent;
 }
@@ -17,7 +15,6 @@
 }
 
 .outcomes-heading {
-    /* FIX 2: Font size aur spacing ko thoda compact kiya */
     font: normal normal bold 34px/44px 'Titillium Web', sans-serif;
     text-align: center;
     color: #000000;
@@ -30,7 +27,6 @@
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
     width: 100%;
-    /* Grid items ko equal height lene ke liye stretch kiya */
     align-items: stretch; 
 }
 
@@ -41,12 +37,10 @@
     text-align: center;
     padding: 0 10px;
     cursor: pointer;
-    /* FIX 3: 100% height taaki saare cards sabse lambe card jitne bade ho jayein */
     height: 100%; 
 }
 
 .outcome-icon-wrapper {
-    /* FIX 4: Icon circles ko chota aur sleek kiya (76px -> 64px) */
     width: 64px; 
     height: 64px;
     background: #6111A2;
@@ -88,15 +82,13 @@
     align-items: center;
     justify-content: center;
     transition: transform 0.3s ease;
-    /* FIX 5: Yeh property arrow ko forcefully ekdum bottom pe dhakel degi, 
-       jisse saare arrows horizontally ek straight line mein aa jayenge! */
     margin-top: auto; 
 }
 
-/* Hover effects */
 .outcome-card:hover .outcome-icon-wrapper {
     transform: translateY(-5px);
     box-shadow: 0 12px 24px rgba(97, 17, 162, 0.25);
+    background: #DEB5FF;
 }
 
 .outcome-card:hover .outcome-arrow {

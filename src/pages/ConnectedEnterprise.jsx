@@ -16,12 +16,13 @@ import Footer from '../layout/Footer/Footer.jsx';
 const ConnectedEnterprise = () => {
   return (
     <>
-    <PageTransition />
+  
       <Header />
       <div className="ce-hero-section">
         <CEHero />
         <div className="ce-askbar-container">
-          <Askbar />
+         
+        <Askbar showCategories={false} />
         </div>
       </div>
       <FutureReady />

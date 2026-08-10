@@ -71,7 +71,7 @@ const IntegrationImpact = () => {
         <div className="ii-left-content">
           
           <h2 className="ii-heading">
-            BUILT FOR INTEGRATION,<br />
+            BUILT FOR INTEGRATION.<br />
             DESIGNED FOR IMPACT.
           </h2>
           <div className="ii-purple-line"></div>

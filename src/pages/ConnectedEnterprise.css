@@ -10,9 +10,9 @@
 .ce-askbar-container {
     width: 100%;
     max-width: 1200px;
-    margin-top: 51px; 
+    margin-top: 20px; 
     margin-bottom: 50px;
-    
+    height: 140px;
     z-index: 10;
     display: flex;
     justify-content: center;

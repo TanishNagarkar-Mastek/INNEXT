@@ -147,6 +147,14 @@
     color: #172554;
 }
 
+.nav-innext-logo {
+    height: 25px; 
+    width: auto;
+    vertical-align: middle;
+    transform: translateY(1px); 
+
+}
+
 @media (max-width: 1100px) {
     .nav {
         position: absolute;

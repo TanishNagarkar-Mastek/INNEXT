@@ -1,0 +1,94 @@
+.pdb-winners-section {
+    padding: 80px 20px;
+    background-color: #FFFFFF;
+    position: relative;
+    z-index: 10;
+}
+
+.pdb-winners-heading {
+    font: normal normal bold 32px/100px Titillium Web;
+    font-size: 32px;
+    font-weight: 700;
+    color: #2a3a84;
+    text-align: center;
+    margin: 0 0 40px 0;
+}
+
+.pdb-carousel-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.pdb-carousel-track {
+    display: flex;
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.pdb-carousel-slide {
+    flex: 0 0 33.3333%;
+    padding: 0 12px;
+    box-sizing: border-box;
+}
+
+.pdb-carousel-image-container {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.pdb-carousel-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 16 / 9;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.pdb-carousel-image-container:hover img {
+    transform: scale(1.03);
+}
+
+.pdb-carousel-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.pdb-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #DBEAFE;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.pdb-dot.active {
+    background-color: #2a3a84;
+    width: 12px;
+    height: 12px;
+}
+
+@media (max-width: 1024px) {
+    .pdb-carousel-slide {
+        flex: 0 0 50%;
+    }
+}
+
+@media (max-width: 768px) {
+    .pdb-carousel-slide {
+        flex: 0 0 100%;
+        padding: 0;
+    }
+    
+    .pdb-carousel-image-container {
+        border-radius: 8px;
+    }
+}

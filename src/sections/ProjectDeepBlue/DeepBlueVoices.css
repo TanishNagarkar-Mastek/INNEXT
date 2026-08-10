@@ -1,0 +1,222 @@
+.pdb-voices-section {
+    padding: 80px 20px;
+    background-color: #FAFAFA;
+    position: relative;
+    z-index: 10;
+}
+
+.pdb-voices-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.pdb-voices-heading {
+    font: normal normal bold 32px/100px Titillium Web;
+    font-size: 32px;
+    font-weight: 700;
+    color: #2a3a84;
+    margin: 0;
+    position: relative;
+    display: inline-block;
+}
+
+.pdb-voices-heading::after {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px;
+    height: 3px;
+    background-color: #2563EB;
+    border-radius: 2px;
+}
+
+.pdb-voices-carousel-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.pdb-voices-track-container {
+    overflow: hidden;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.pdb-voices-track {
+    display: flex;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.pdb-voices-slide {
+    flex: 0 0 33.3333%;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+.pdb-voice-card {
+    background: #FFFFFF;
+    border: 1px solid #F1F5F9;
+    border-radius: 16px;
+    padding: 35px 30px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.03);
+    transition: box-shadow 0.3s ease;
+}
+
+.pdb-voice-card:hover {
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.08);
+}
+
+.pdb-voice-content-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    flex-grow: 1;
+    margin-bottom: 30px;
+}
+
+.pdb-quote-mark {
+    font-family: Arial, sans-serif;
+    font-size: 50px;
+    font-weight: 900;
+    color: #2563EB;
+    line-height: 0.8;
+    margin-top: 5px;
+}
+
+.pdb-voice-text {
+    font: normal normal medium 18px/27px Poppins;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #2a3a84;
+    font-weight: 500;
+    margin: 0;
+    text-align: left;
+}
+
+.pdb-voice-author {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.pdb-author-img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #E2E8F0;
+}
+
+.pdb-author-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.pdb-author-info h4 {
+    font: normal normal 600 16px/25px Poppins;
+    font-size: 14px;
+    font-weight: 700;
+    color: #2a3a84;
+    margin: 0 0 4px 0;
+    text-align: left;
+    width: 100%;
+}
+
+.pdb-author-info p {
+    font: normal normal 600 16px/25px Poppins;
+    font-size: 13px;
+    color: #64748B;
+    margin: 0;
+    text-align: left;
+    width: 100%;
+}
+
+.pdb-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    color: #1E3A8A;
+    cursor: pointer;
+    z-index: 5;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.pdb-nav-btn:hover {
+    background-color: #2563EB;
+    color: #FFFFFF;
+    border-color: #2563EB;
+}
+
+.pdb-nav-btn.left {
+    left: -24px;
+}
+
+.pdb-nav-btn.right {
+    right: -24px;
+}
+
+.pdb-voices-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.pdb-voice-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #DBEAFE;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.pdb-voice-dot.active {
+    background-color: #2a3a84;
+    width: 10px;
+    height: 10px;
+}
+
+@media (max-width: 1024px) {
+    .pdb-voices-slide {
+        flex: 0 0 50%;
+    }
+}
+
+@media (max-width: 768px) {
+    .pdb-voices-slide {
+        flex: 0 0 100%;
+    }
+    
+    .pdb-nav-btn {
+        display: none; 
+    }
+    
+    .pdb-voices-carousel-wrapper {
+        padding: 0 10px;
+    }
+}

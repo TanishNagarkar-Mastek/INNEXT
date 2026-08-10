@@ -1,0 +1,126 @@
+.pdb-explore-section {
+    padding: 60px 20px 100px 20px;
+    background-color: #FFFFFF;
+    position: relative;
+    z-index: 10;
+}
+
+.pdb-explore-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.pdb-explore-heading {
+    font: normal normal bold 32px/100px Titillium Web;
+    font-size: 36px;
+    font-weight: 700;
+    color:#2a3a84;
+    position: relative;
+    display: inline-block;
+    margin: 0;
+}
+
+.pdb-explore-heading::after {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 3px;
+    background-color: #2563EB;
+    border-radius: 2px;
+}
+
+.pdb-explore-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.pdb-explore-card {
+    padding: 0 24px;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.pdb-explore-card:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 10%;
+    height: 80%;
+    width: 1px;
+    background-color: #E2E8F0;
+}
+
+.pdb-explore-icon-wrap {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: #EFF6FF;
+    color: #2a3a84;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    margin-bottom: 24px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pdb-explore-title {
+    font: normal normal bold 18px/26px Titillium Web;
+    font-size: 16px;
+    font-weight: 700;
+    color: #2a3a84;
+    margin: 0 0 12px 0;
+    line-height: 1.4;
+    min-height: 44px;
+}
+
+.pdb-explore-desc {
+    font: normal normal normal 14px/21px Titillium Web;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #475569;
+    margin: 0;
+}
+
+.pdb-explore-card:hover .pdb-explore-icon-wrap {
+    transform: translateY(-8px);
+    background-color: #2a3a84;
+    color: #FFFFFF;
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.3);
+}
+
+@media (max-width: 1024px) {
+    .pdb-explore-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px 0;
+    }
+
+    .pdb-explore-card:not(:last-child)::after {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .pdb-explore-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .pdb-explore-title {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .pdb-explore-grid {
+        grid-template-columns: 1fr;
+    }
+}

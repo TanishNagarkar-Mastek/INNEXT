@@ -1,0 +1,185 @@
+.pdb-hero-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 700px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    overflow: hidden;
+    /* Sample your video's dominant navy tone here — this shows through 
+       once video+overlay fade out at the bottom */
+    background: linear-gradient(to bottom, #0a1f3d 0%, #0a1f3d 65%, #ffffff 100%);
+}
+
+.pdb-hero-video {
+    position: absolute;
+    top: 25% !important; 
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: cover;
+    z-index: 1;
+    /* Fade the video itself to transparent near the bottom, revealing
+       the container's navy→white gradient underneath */
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        black 0%,
+        black 60%,
+        rgba(0,0,0,0.7) 75%,
+        rgba(0,0,0,0.3) 88%,
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to bottom,
+        black 0%,
+        black 60%,
+        rgba(0,0,0,0.7) 75%,
+        rgba(0,0,0,0.3) 88%,
+        transparent 100%
+    );
+}
+
+
+
+/* pdb-fade-bottom is no longer needed — delete it, or keep it empty */
+
+
+
+.pdb-hero-content {
+    position: relative;
+    z-index: 4;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto;
+    padding: 0;
+
+    text-align: center;
+
+    opacity: 1;
+    transform: translateY(-30%);
+    -webkit-font-smoothing: antialiased;
+}
+.pdb-hero-overlay {
+    position: absolute;
+    inset: 0;
+    /* Much lower opacity, and tighter falloff — only the left ~35% 
+       gets a subtle scrim, rest of the video stays untouched */
+    background: linear-gradient(
+        90deg,
+        rgba(15, 23, 42, 0.35) 0%,
+        rgba(15, 23, 42, 0.15) 30%,
+        transparent 45%
+    );
+    z-index: 2;
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        black 0%,
+        black 60%,
+        rgba(0,0,0,0.7) 75%,
+        rgba(0,0,0,0.3) 88%,
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to bottom,
+        black 0%,
+        black 60%,
+        rgba(0,0,0,0.7) 75%,
+        rgba(0,0,0,0.3) 88%,
+        transparent 100%
+    );
+}
+.pdb-overline {
+    font: normal normal 600 16px/24px Titillium Web;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    color: #ffffff;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.pdb-title {
+    font: normal normal bold 78px/67px Titillium Web;
+    font-weight: 700;
+    font-size: clamp(52px, 7.5vw, 90px);
+    line-height: 1.05;
+    margin: 0 0 14px 0;
+    letter-spacing: -1px;
+    text-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
+}
+
+.pdb-title-dark {
+    color: #FFFFFF !important;
+}
+
+.pdb-title-blue {
+    color: #6cebf9 !important;
+}
+
+.pdb-subtitle {
+    font: normal normal medium 27px/40px Poppins;
+    font-weight: 600;
+    font-size: clamp(18px, 2.5vw, 24px);
+    color: #F1F5F9;
+    margin: 0 0 32px 0;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.pdb-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #2563EB;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 16px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4);
+    transition: all 0.3s ease;
+}
+
+.pdb-cta-btn:hover {
+    background-color: #1D4ED8;
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.5);
+}
+
+.pdb-btn-icon {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.pdb-cta-btn:hover .pdb-btn-icon {
+    transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+    .pdb-hero-container {
+        justify-content: center;
+    }
+
+    .pdb-hero-overlay {
+        background: rgba(15, 23, 42, 0.65);
+    }
+
+    .pdb-hero-content {
+        align-items: center;
+        text-align: center;
+        padding: 0 20px;
+    }
+}

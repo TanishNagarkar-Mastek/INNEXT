@@ -19,7 +19,8 @@ const suggestions = [
   },
 ];
 
-function AskBar() {
+
+function AskBar({ showCategories = true }) {
   const [query, setQuery] = useState("");
   const [activeChip, setActiveChip] = useState(null);
 
@@ -61,18 +62,21 @@ function AskBar() {
             
           </div>
 
-          <div className="ask-chips">
-            {suggestions.map((item) => (
-              <button
-                key={item.text}
-                className={`chip ${activeChip === item.text ? "active" : ""}`}
-                onClick={() => setActiveChip(item.text)}
-              >
-                <span className="dot">{item.icon}</span>
-                <span>{item.text}</span>
-              </button>
-            ))}
-          </div>
+         
+          {showCategories && (
+            <div className="ask-chips">
+              {suggestions.map((item) => (
+                <button
+                  key={item.text}
+                  className={`chip ${activeChip === item.text ? "active" : ""}`}
+                  onClick={() => setActiveChip(item.text)}
+                >
+                  <span className="dot">{item.icon}</span>
+                  <span>{item.text}</span>
+                </button>
+              ))}
+            </div>
+          )}
           
         </div>
       </div>

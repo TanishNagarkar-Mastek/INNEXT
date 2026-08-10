@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { FiChevronDown, FiMenu } from "react-icons/fi";
 import mastekLogo from "../../assets/images/mastek-logo.png";
+import innextLogo from "../../assets/images/INNEXT-Title (3).png";
 import InnextMegaMenu from "./InnextMegaMenu"; 
 import "./Header.css";
 
@@ -37,7 +38,16 @@ function Header() {
                 onMouseLeave={() => setActiveDropdown(null)}
               >
                 <div className="nav-link" onClick={() => toggleDropdown(item.title)}>
-                  <span>{item.title}</span>
+                  
+                 
+                  <span>
+                    {item.title === "INNEXT" ? (
+                      <img src={innextLogo} alt="INNEXT" className="nav-innext-logo" />
+                    ) : (
+                      item.title
+                    )}
+                  </span>
+
                   {item.hasDropdown && <FiChevronDown className="nav-chevron" />}
                 </div>
                 
