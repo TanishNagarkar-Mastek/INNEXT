@@ -1,14 +1,18 @@
-import DeepBlueHero from "../sections/ProjectDeepBlue/DeepBlueHero";
+import DeepBlueHero from "../sections/ProjectDeepBlue/DeepBlueHero/DeepBlueHero.jsx";
+import { useEffect } from "react";
 import Header from "../layout/Header/Header";
-import DeepBlueStats from "../sections/ProjectDeepBlue/DeepBlueStats";
-import DeepBlueExplore from "../sections/ProjectDeepBlue/DeepBlueExplore";
-import DeepBlueWinners from "../sections/ProjectDeepBlue/DeepBlueWinners";
-import DeepBlueJourney from "../sections/ProjectDeepBlue/DeepBlueJourney";
-import DeepBlueVoices from "../sections/ProjectDeepBlue/DeepBlueVoices";
-import DeepBlueCTA from "../sections/ProjectDeepBlue/DeepBlueCTA";
+import DeepBlueStats from "../sections/ProjectDeepBlue/DeepBlueStats/DeepBlueStats.jsx";
+import DeepBlueExplore from "../sections/ProjectDeepBlue/DeepBlueExplore/DeepBlueExplore.jsx";
+import DeepBlueWinners from "../sections/ProjectDeepBlue/DeepBlueWinners/DeepBlueWinners.jsx";
+import DeepBlueJourney from "../sections/ProjectDeepBlue/DeepBlueJourney/DeepBlueJourney.jsx";
+import DeepBlueVoices from "../sections/ProjectDeepBlue/DeepBlueVoices/DeepBlueVoices.jsx";
+import DeepBlueCTA from "../sections/ProjectDeepBlue/DeepBlueCTA/DeepBlueCTA.jsx";
 import Footer from "../layout/Footer/Footer.jsx"
 
 const ProjectDeepBlue = () => {
+  useEffect(()=>{
+    window.scrollTo(0,0)
+  },[])
   return (
    <>
       <Header />

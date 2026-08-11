@@ -1,0 +1,115 @@
+/* Main Section */
+.pl-section {
+    width: 100%;
+    background-color: #FFFFFF;
+    padding: 60px 0; 
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Container for the Carousel */
+.pl-carousel-container {
+    width: 100%;
+    max-width: 1400px; 
+    position: relative;
+    overflow: hidden;
+}
+
+/* Fade Effect */
+.pl-carousel-container::before,
+.pl-carousel-container::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 150px;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.pl-carousel-container::before {
+    left: 0;
+    background: linear-gradient(to right, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%);
+}
+
+.pl-carousel-container::after {
+    right: 0;
+    background: linear-gradient(to left, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%);
+}
+
+/* Track */
+.pl-carousel-track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    animation: scrollLogos 40s linear infinite; 
+}
+
+.pl-carousel-track:hover {
+    animation-play-state: paused;
+}
+
+.pl-logo-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 220px; 
+    padding: 0 20px; 
+}
+
+.pl-base-logo {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 50px; 
+    object-fit: contain; 
+    transition: transform 0.3s ease;
+}
+
+.pl-base-logo:hover {
+    transform: scale(1.1);
+}
+
+
+
+.logo-maestro { max-height: 70px !important; }
+
+/* Jo logos bohot patle/lambe hain aur chote lag rahe the, unko scale kiya */
+.logo-avironix { max-height: 40px !important; transform: scale(1.2); }
+.logo-avironix:hover { transform: scale(1.35); } /* Custom hover kyunki scale change kiya */
+
+/* Stacked/Tall logos ko thodi zyada height allow ki */
+.logo-niraltek { max-height: 60px !important; }
+.logo-livnsense { max-height: 95px !important; }
+.logo-syook { max-height: 48px !important; }
+.logo-maya { max-height: 45px !important; }
+.logo-aiplanet { max-height: 45px !important; }
+.logo-algoriz { max-height: 48px !important; }
+.logo-radiant { max-height: 150px !important; }
+.logo-litmus { max-height: 48px !important; }
+.logo-avironix { max-height: 120px !important; }
+
+
+
+/* Animation */
+@keyframes scrollLogos {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .pl-section { padding: 40px 0; }
+    .pl-carousel-container::before,
+    .pl-carousel-container::after { width: 60px; }
+    .pl-logo-slide { width: 160px; padding: 0 15px; }
+    
+    /* Mobile ke liye base max-height choti kardi */
+    .pl-base-logo { max-height: 35px; }
+    
+    /* Custom mobile scale adjustments agar chahiye toh yahan daal dena */
+    .logo-maestro { max-height: 28px !important; }
+    .logo-niraltek { max-height: 45px !important; }
+    .logo-livnsense { max-height: 45px !important; }
+}

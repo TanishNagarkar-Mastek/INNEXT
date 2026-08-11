@@ -8,7 +8,7 @@
 .pdb-cta-banner {
     max-width: 1200px;
     margin: 0 auto;
-    background: linear-gradient(135deg, #F0F4FF 0%, #E2EEFF 100%);
+    background-image: url('../../../assets/images/partner-bg.png');
     border-radius: 20px;
     padding: 50px 60px;
     display: flex;
@@ -38,20 +38,23 @@
 }
 
 .pdb-cta-title {
-   font: normal normal bold 32px/100px Titillium Web;
+    font: normal normal bold 38px/58px Titillium Web;
     font-size: clamp(28px, 3.5vw, 40px);
     font-weight: 700;
-    color: #0F172A;
+    color: #ffffff;
     margin: 0 0 12px 0;
     line-height: 1.2;
+    text-transform: uppercase;
+    text-align: left;
 }
 
 .pdb-cta-desc {
-    font: normal normal medium 27px/40px Poppins;
+    font: normal normal normal 28px/43px Titillium Web;
     font-size: clamp(15px, 1.6vw, 17px);
-    color: #475569;
+    color: #ffffff;
     margin: 0;
     line-height: 1.6;
+    text-align: left;
 }
 
 .pdb-cta-action {
@@ -63,23 +66,23 @@
 .pdb-cta-button {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 10px;
-    background-color: #2563EB;
-    color: #FFFFFF;
-    font-family: 'Inter', sans-serif;
-    font-weight: 600;
-    font-size: 16px;
-    padding: 16px 36px;
-    border-radius: 50px;
+    height: 52px; 
+    padding: 0 28px; 
+    background: #ffffff;
+    border-radius: 6px;
+    color: #9944DE;
+    font: normal normal bold 18px/28px "Titillium Web", sans-serif !important;
     text-decoration: none;
-    box-shadow: 0 10px 20px rgba(37, 99, 235, 0.25);
     transition: all 0.3s ease;
+    white-space: nowrap;
 }
 
+
 .pdb-cta-button:hover {
-    background-color: #1D4ED8;
-    transform: translateY(-2px);
-    box-shadow: 0 14px 26px rgba(37, 99, 235, 0.35);
+   transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 .pdb-cta-btn-icon {

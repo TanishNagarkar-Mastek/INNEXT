@@ -1,4 +1,5 @@
 import { FiArrowRight } from 'react-icons/fi';
+import partnerbg from "../../../assets/images/partner-bg.png"
 import './DeepBlueCTA.css';
 
 const DeepBlueCTA = () => {

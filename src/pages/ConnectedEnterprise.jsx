@@ -1,4 +1,5 @@
 import React from 'react';
+import { useEffect } from 'react';
 import './ConnectedEnterprise.css';
 import Header from '../layout/Header/Header.jsx';
 import PageTransition from '../layout/PageTransition/PageTransition.jsx';
@@ -14,6 +15,9 @@ import PartnerCTA from '../sections/Home/PartnerCTA/PartnerCTA.jsx';
 import Footer from '../layout/Footer/Footer.jsx';
 
 const ConnectedEnterprise = () => {
+  useEffect(()=>{
+     window.scrollTo(0,0)
+  },[])
   return (
     <>
   

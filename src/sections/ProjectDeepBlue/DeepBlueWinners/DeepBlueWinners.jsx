@@ -1,11 +1,11 @@
 import { useState, useEffect } from 'react';
 import './DeepBlueWinners.css';
 
-import win1 from '../../assets/images/deepblue-winers.jpg'; 
-import win2 from '../../assets/images/deepblue-winers.jpg'; 
-import win3 from '../../assets/images/deepblue-winers.jpg'; 
-import win4 from '../../assets/images/deepblue-winers.jpg'; 
-import win5 from '../../assets/images/deepblue-winers.jpg';  
+import win1 from '../../../assets/images/deepblue-winers.jpg'; 
+import win2 from '../../../assets/images/deepblue-winers.jpg'; 
+import win3 from '../../../assets/images/deepblue-winers.jpg'; 
+import win4 from '../../../assets/images/deepblue-winers.jpg'; 
+import win5 from '../../../assets/images/deepblue-winers.jpg';  
 
 const winnersData = [
   win1,

@@ -9,9 +9,10 @@
     font: normal normal bold 32px/100px Titillium Web;
     font-size: 32px;
     font-weight: 700;
-    color: #2a3a84;
+    color: #000000;
     text-align: center;
     margin: 0 0 40px 0;
+    text-transform: uppercase;
 }
 
 .pdb-carousel-wrap {
@@ -63,7 +64,7 @@
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    background-color: #DBEAFE;
+    background-color: #E6E6E6;
     border: none;
     cursor: pointer;
     transition: all 0.3s ease;
@@ -71,7 +72,7 @@
 }
 
 .pdb-dot.active {
-    background-color: #2a3a84;
+    background-color: #BEBEBE;
     width: 12px;
     height: 12px;
 }

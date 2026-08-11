@@ -35,14 +35,14 @@ const helpItems = [
     desc: "Mastek's flagship innovation buildathon for real-world problem solving",
     image: deepBlueImg,
     icon: deepBlueIcon,
-    link: "#",
+    link: "/project-deep-blue",
   },
   {
     title: "IP & Patents",
     desc: "Protect, manage and maximize your intellectual property",
     image: patentsImg,
     icon: patentsIcon,
-    link: "#",
+    link: "/ip-governance",
   },
   {
     title: "Ventures",

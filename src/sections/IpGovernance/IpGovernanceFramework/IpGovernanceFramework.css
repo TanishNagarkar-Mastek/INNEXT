@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Titillium+Web:wght@700&display=swap');
+
+.ipg-section {
+    width: 100%;
+    /* 🟢 REDUCED: Padding aur kam kardi */
+    padding: 50px 0 60px; 
+    background-color: #FFFFFF;
+}
+
+.ipg-container {
+    max-width: 1320px;
+    width: 92%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ipg-header {
+    text-align: center;
+    /* 🟢 REDUCED: Title aur grid ke beech ka gap */
+    margin-bottom: 40px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Main Title Styling */
+.ipg-title {
+    font-family: "Titillium Web", sans-serif;
+    font-weight: bold;
+    /* 🟢 REDUCED: Main title ko aur compact kiya */
+    font-size: clamp(24px, 2.8vw, 28px); 
+    line-height: 1.2;
+    letter-spacing: 0px;
+    color: #000000;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* 3-Column Grid Layout */
+.ipg-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 🟢 REDUCED: Grid items ke beech ka gap */
+    gap: 35px 25px; 
+    width: 100%;
+}
+
+.ipg-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Icon Circle Wrapper */
+.ipg-icon-wrapper {
+    /* 🟢 REDUCED: Icon circle ko 72px se 64px kar diya */
+    width: 64px; 
+    height: 64px;
+    background-color: #6111A2;
+    color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px; /* Icon size bhi chota kiya */
+    margin-bottom: 14px; /* Icon aur text ka gap kam kiya */
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 6px 15px rgba(97, 17, 162, 0.12); 
+}
+
+/* Hover State */
+.ipg-item:hover .ipg-icon-wrapper {
+    background-color: #E9D5FF;
+    color: #6111A2;
+    transform: translateY(-4px); 
+}
+
+/* Item Title */
+.ipg-item-title {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    /* 🟢 REDUCED: Text size chota kiya */
+    font-size: clamp(15px, 1.4vw, 16px); 
+    line-height: 1.4;
+    color: #0D0D0D;
+    margin: 0 0 6px 0;
+}
+
+/* Item Description */
+.ipg-item-desc {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    /* 🟢 REDUCED: Paragraph size aur shrink kiya */
+    font-size: clamp(12px, 1vw, 13px); 
+    line-height: 1.5;
+    color: #4B5563;
+    margin: 0;
+    /* 🟢 REDUCED WIDTH: Text ko aur tight wrap karne ke liye */
+    max-width: 270px; 
+}
+
+/* Responsive Breakdown */
+@media (max-width: 1024px) {
+    .ipg-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 25px;
+    }
+}
+
+@media (max-width: 650px) {
+    .ipg-section {
+        padding: 35px 0 45px;
+    }
+    .ipg-header {
+        margin-bottom: 30px;
+    }
+    .ipg-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .ipg-icon-wrapper {
+        width: 54px; /* Mobile pe aur chota */
+        height: 54px;
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+}

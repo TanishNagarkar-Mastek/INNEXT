@@ -131,12 +131,14 @@
     margin: 0 0 4px 0;
     color: #0F172A;
     font: normal normal 600 16px/21px "Poppins", sans-serif !important;
+    text-align: left;
 }
 
 .explore-content p {
     margin: 0;
     color: #64748B;
     font: normal normal 500 14px/21px "Poppins", sans-serif !important;
+    text-align: left;
 }
 
 .explore-arrow {

@@ -4,17 +4,15 @@
     height: 100vh;
     min-height: 700px;
     display: flex;
-    justify-content: flex-start;
+    justify-content: center;
     align-items: center;
     overflow: hidden;
-    /* Sample your video's dominant navy tone here — this shows through 
-       once video+overlay fade out at the bottom */
     background: linear-gradient(to bottom, #0a1f3d 0%, #0a1f3d 65%, #ffffff 100%);
 }
 
 .pdb-hero-video {
     position: absolute;
-    top: 25% !important; 
+    top: 50% !important; 
     left: 50%;
     transform: translate(-50%, -50%);
     min-width: 100%;
@@ -23,8 +21,7 @@
     height: auto;
     object-fit: cover;
     z-index: 1;
-    /* Fade the video itself to transparent near the bottom, revealing
-       the container's navy→white gradient underneath */
+    
     -webkit-mask-image: linear-gradient(
         to bottom,
         black 0%,
@@ -42,82 +39,69 @@
         transparent 100%
     );
 }
-
-
-
-/* pdb-fade-bottom is no longer needed — delete it, or keep it empty */
-
-
 
 .pdb-hero-content {
     position: relative;
     z-index: 4;
-
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    
     width: 100%;
-    max-width: 900px;
-
+    max-width: 1000px;
     margin: 0 auto;
-    padding: 0;
-
+    padding: 0 24px;
     text-align: center;
-
     opacity: 1;
-    transform: translateY(-30%);
+    transform: translateY(-10%); 
     -webkit-font-smoothing: antialiased;
+    margin-bottom: 5%;
 }
+
 .pdb-hero-overlay {
     position: absolute;
     inset: 0;
-    /* Much lower opacity, and tighter falloff — only the left ~35% 
-       gets a subtle scrim, rest of the video stays untouched */
     background: linear-gradient(
         90deg,
-        rgba(15, 23, 42, 0.35) 0%,
-        rgba(15, 23, 42, 0.15) 30%,
-        transparent 45%
+        rgba(15, 23, 42, 0.45) 0%,
+        rgba(15, 23, 42, 0.25) 40%,
+        transparent 60%
     );
     z-index: 2;
-    -webkit-mask-image: linear-gradient(
-        to bottom,
-        black 0%,
-        black 60%,
-        rgba(0,0,0,0.7) 75%,
-        rgba(0,0,0,0.3) 88%,
-        transparent 100%
-    );
-    mask-image: linear-gradient(
-        to bottom,
-        black 0%,
-        black 60%,
-        rgba(0,0,0,0.7) 75%,
-        rgba(0,0,0,0.3) 88%,
-        transparent 100%
-    );
+    pointer-events: none;
 }
+
+/* === UPDATED CAPSULE BADGE (Transparent with Border, Placed Above Heading) === */
 .pdb-overline {
-    font: normal normal 600 16px/24px Titillium Web;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.7); /* Clean white border */
+    border-radius: 50px;
+    padding: 8px 24px;
+    background: transparent; /* Background fully transparent */
+    backdrop-filter: blur(4px);
+    margin-bottom: 20px; /* Space between capsule and heading */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.pdb-overline span {
+    font-family: "Titillium Web", sans-serif;
     font-weight: 700;
-    font-size: 13px;
-    letter-spacing: 1.5px;
+    font-size: 14px;
+    letter-spacing: 2px;
     color: #ffffff;
     text-transform: uppercase;
-    margin-bottom: 14px;
-    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
 }
 
 .pdb-title {
-    font: normal normal bold 78px/67px Titillium Web;
+    font: normal normal bold 78px/67px "Titillium Web", sans-serif;
     font-weight: 700;
-    font-size: clamp(52px, 7.5vw, 90px);
-    line-height: 1.05;
-    margin: 0 0 14px 0;
+    font-size: clamp(48px, 6.5vw, 80px);
+    line-height: 1.1;
+    margin: 0 0 16px 0; /* Margin reset kar diya taaki heading apni jagah par rahe */
     letter-spacing: -1px;
-    text-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.6);
 }
 
 .pdb-title-dark {
@@ -125,29 +109,35 @@
 }
 
 .pdb-title-blue {
-    color: #6cebf9 !important;
+    color: #ffffff !important;
+    font: normal normal normal 56px/67px Titillium Web;
 }
 
 .pdb-subtitle {
-    font: normal normal medium 27px/40px Poppins;
+    font: normal normal medium 27px/40px "Poppins", sans-serif;
     font-weight: 600;
-    font-size: clamp(18px, 2.5vw, 24px);
+    font-size: clamp(18px, 2.2vw, 22px);
     color: #F1F5F9;
     margin: 0 0 32px 0;
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.pdb-cta-wrapper {
+    display: flex;
+    justify-content: center;
 }
 
 .pdb-cta-btn {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    background-color: #2563EB;
+    background-color: #448FFF;
     color: #FFFFFF;
-    font-family: 'Inter', sans-serif;
-    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
     font-size: 16px;
-    padding: 16px 36px;
-    border-radius: 50px;
+    padding: 14px 32px;
+    border-radius: 10px;
     text-decoration: none;
     box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4);
     transition: all 0.3s ease;
@@ -181,5 +171,6 @@
         align-items: center;
         text-align: center;
         padding: 0 20px;
+        transform: translateY(0);
     }
 }

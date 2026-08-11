@@ -1,4 +1,5 @@
 import { FiArrowRight } from "react-icons/fi";
+import {Link} from 'react-router-dom';
 import partnerBg from "../../../assets/images/partner-bg.png"; 
 import "./PartnerCTA.css";
 
@@ -14,11 +15,11 @@ function PartnerCTA() {
             <h2>Explore partnership with INNEXT?</h2>
             <p>Let's co-create the future of your enterprise.</p>
           </div>
-
-          <a href="/partner" className="cta-btn">
+      
+           <Link to="/partner-with-innext" className="cta-btn">
             <span>PARTNER WITH INNEXT</span>
             <FiArrowRight />
-          </a>
+          </Link>
         </div>
       </div>
     </section>

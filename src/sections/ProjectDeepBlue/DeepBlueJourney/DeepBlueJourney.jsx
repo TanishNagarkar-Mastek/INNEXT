@@ -1,7 +1,7 @@
 import { FiPlayCircle } from 'react-icons/fi';
 import { FaPlay } from 'react-icons/fa';
 import './DeepBlueJourney.css';
-import videoThumb from '../../assets/images/hero-bg.png'; 
+import videoThumb from '../../../assets/images/hero-bg.png'; 
 
 const DeepBlueJourney = () => {
   return (

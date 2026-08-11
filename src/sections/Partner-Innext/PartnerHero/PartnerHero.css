@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Titillium+Web:wght@400;600;700&display=swap');
+
+/* Main Section Container */
+.partner-hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(180deg, #F9F5FF 0%, #FFFFFF 100%);
+    padding-top: 100px;
+    z-index: 1; 
+}
+
+.partner-hero-section::before {
+    content: "";
+    position: absolute;
+    top: -5%;
+    left: 0;
+    width: 100%;
+    
+    height: 80%; 
+    
+    background-image: url('../../../assets/images/INNEXT-Partner-bg.png');
+    background-size: cover;
+    background-position: center 85%; 
+    background-repeat: no-repeat;
+    z-index: -1; 
+    
+    /* 🟢 THE MAGIC: Smooth buttery bottom fade (Exactly like your previous section) */
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        black 0%,
+        black 65%,
+        rgba(0,0,0,0.8) 75%,
+        rgba(0,0,0,0.4) 88%,
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to bottom,
+        black 0%,
+        black 65%,
+        rgba(0,0,0,0.8) 75%,
+        rgba(0,0,0,0.4) 88%,
+        transparent 100%
+    );
+}
+
+.partner-hero-content-wrapper {
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 24px;
+    z-index: 2;
+}
+
+/* Top Pill Badge */
+.partner-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #6111A2;
+    border-radius: 50px;
+    padding: 6px 18px;
+    color: #6111A2;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 28px;
+    background: transparent; 
+}
+
+.partner-badge-icon {
+    font-size: 16px;
+}
+
+/* Headings - HUGE SIZES AS REQUESTED */
+.partner-main-title {
+    font: normal normal bold 78px/67px "Titillium Web", sans-serif;
+    color: #2D396F;
+    margin: 0 0 24px 0;
+    text-align: center;
+    letter-spacing: 0px;
+}
+
+.partner-title-highlight {
+    font: normal normal normal 56px/67px "Titillium Web", sans-serif;
+    background: transparent linear-gradient(285deg, #6111A2 0%, #9944DE 100%) 0% 0% no-repeat padding-box;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Description - HUGE SIZES AS REQUESTED */
+.partner-description {
+    font: normal normal medium 27px/40px "Poppins", sans-serif;
+    font-weight: 500;
+    color: #222222;
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    text-align: center;
+}
+
+/* CTA Button */
+.partner-cta-wrapper {
+    margin-bottom: 60px;
+}
+
+.partner-hero-btn {
+    background: transparent linear-gradient(285deg, #6111A2 0%, #9944DE 100%) 0% 0% no-repeat padding-box;
+    font: normal normal bold 18px/27px "Titillium Web", sans-serif;
+    color: #FFFFFF;
+    border: none;
+    padding: 16px 36px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(97, 17, 162, 0.25);
+    transition: all 0.3s ease;
+}
+
+.partner-hero-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(97, 17, 162, 0.4);
+    background: #2D396F;
+}
+
+.partner-hero-btn span {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.partner-hero-btn:hover span {
+    transform: translateX(4px);
+}
+
+/* Stats Card Strip */
+.partner-stats-strip-container {
+    width: 100%;
+    padding: 0 24px;
+    display: flex;
+    justify-content: center;
+    margin-top: auto;
+    margin-bottom: 40px;
+    z-index: 10;
+}
+
+/* Solid White Stats Card */
+.partner-stats-card {
+    background-color: #FFFFFF; 
+    border: 1px solid #EAEAEA;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    width: 100%;
+    padding: 40px 20px;
+}
+
+.partner-stat-item {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    padding: 0 15px;
+}
+
+/* Dividers */
+.partner-stat-item:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 15%;
+    height: 70%;
+    width: 1px;
+    background-color: rgba(97, 17, 162, 0.15);
+}
+
+/* Alternating colors for stats numbers */
+.partner-stat-item:nth-child(odd) .partner-stat-num {
+    color: #6111A2;
+}
+
+.partner-stat-item:nth-child(even) .partner-stat-num {
+    color: #448FFF; 
+}
+
+/* Stat Numbers */
+.partner-stat-num {
+    font: normal normal bold 42px/52px "Titillium Web", sans-serif;
+    margin: 0 0 4px 0;
+}
+
+.partner-stat-label {
+    font: normal normal 600 16px/24px "Poppins", sans-serif;
+    color: #4B5563;
+    margin: 0;
+}
+
+/* Responsive Breakdown */
+@media (max-width: 1024px) {
+    .partner-main-title {
+        font: normal normal bold 64px/56px "Titillium Web", sans-serif;
+    }
+    .partner-title-highlight {
+        font: normal normal normal 44px/56px "Titillium Web", sans-serif;
+    }
+    .partner-description {
+        font: normal normal medium 22px/34px "Poppins", sans-serif;
+    }
+    .partner-stat-num {
+        font: normal normal bold 36px/46px "Titillium Web", sans-serif;
+    }
+}
+
+@media (max-width: 768px) {
+    .partner-hero-section {
+        padding-top: 80px;
+    }
+    .partner-hero-section::before {
+        height: 75%;
+    }
+    .partner-main-title {
+        font: normal normal bold 42px/48px "Titillium Web", sans-serif;
+    }
+    .partner-title-highlight {
+        font: normal normal normal 32px/42px "Titillium Web", sans-serif;
+    }
+    .partner-description {
+        font: normal normal medium 18px/28px "Poppins", sans-serif;
+    }
+    .partner-stats-card {
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px;
+    }
+    .partner-stat-item:not(:last-child)::after {
+        right: 15%;
+        left: 15%;
+        top: 100%;
+        width: 70%;
+        height: 1px;
+        margin-top: 15px;
+    }
+}

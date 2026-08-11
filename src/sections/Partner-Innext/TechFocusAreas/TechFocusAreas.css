@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;700&display=swap');
+
+.tfa-section {
+    width: 100%;
+    padding: 70px 0 90px;
+    background: #fff;
+}
+
+.tfa-container {
+    max-width: 1320px;
+    width: 92%;
+    margin: 0 auto;
+}
+
+/* Main Section Title */
+.tfa-main-title {
+    font: normal normal bold 32px/1.3 "Titillium Web", sans-serif;
+    color: #000000;
+    margin-bottom: 40px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* 5-Column Grid Layout */
+.tfa-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+/* Card Setup (4/5 Aspect Ratio for perfect vertical balance) */
+.tfa-card {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4/5;
+    text-decoration: none;
+    color: #fff;
+    overflow: hidden;
+    border-radius: 14px;
+    position: relative;
+    transition: transform .45s ease, box-shadow .45s ease;
+    cursor: pointer; 
+}
+
+/* Base Image Layer */
+.tfa-card-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: transform .6s ease;
+    z-index: 0;
+}
+
+/* DEFAULT OVERLAY - Light at top (20%) so image pops, Dark at bottom (85%) for text */
+.tfa-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(15, 22, 52, 0.20) 0%, rgba(15, 22, 52, 0.45) 45%, rgba(8, 14, 40, 0.85) 100%);
+    transition: background .45s ease;
+    z-index: 1;
+}
+
+/* Content Layer */
+.tfa-card-content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 15px;
+    z-index: 2;
+}
+
+/* Icon - Spacing tight kar di */
+.tfa-icon-wrapper {
+    font-size: 42px; 
+    color: #FFFFFF;
+    margin-bottom: 2px; /* Reduced gap */
+    filter: drop-shadow(0 6px 14px rgba(255,255,255,.15));
+    transition: transform .35s;
+}
+
+/* Card Title - Min-height hata ke seedha block kiya taaki extra invisible space gayab ho */
+.tfa-card-title {
+    font: normal normal bold 18px/28px "Titillium Web", sans-serif !important;
+    color: #FFFFFF;
+    margin: 0 0 8px 0;
+    display: block; 
+    text-align: center;
+    transition: transform .35s ease;
+}
+
+/* Card Description */
+.tfa-card-desc {
+    font: normal normal normal 14px/21px "Titillium Web", sans-serif !important;
+    color: rgba(255,255,255,.85);
+    margin: 0;
+    min-height: 42px; 
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    transition: color .35s ease, transform .35s ease;
+}
+
+/* EXPLORE Button - Perfectly Centered at Bottom */
+.tfa-explore-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%; 
+    gap: 6px; 
+    font-family: "Titillium Web", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    opacity: 0;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 24px; 
+    transform: translateY(15px);
+    transition: opacity .4s ease, transform .4s ease;
+}
+
+.tfa-explore-icon {
+    font-size: 16px;
+    margin-top: 1px; 
+    transition: transform 0.3s ease;
+}
+
+
+/* =========================================
+   HOVER EFFECTS & ANIMATIONS
+   ========================================= */
+
+.tfa-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 22px 50px rgba(153, 68, 222, .18), 0 8px 18px rgba(0,0,0,.08);
+}
+
+.tfa-card:hover .tfa-card-bg {
+    transform: scale(1.08);
+}
+
+/* Hover Gradient */
+.tfa-card:hover .tfa-card-overlay {
+    background: transparent linear-gradient(142deg, rgba(153, 68, 222, 0.85) 0%, rgba(68, 143, 255, 0.85) 100%) 0% 0% no-repeat padding-box;
+}
+
+/* Lift content UP to make room for the EXPLORE button */
+.tfa-card:hover .tfa-icon-wrapper {
+    transform: translateY(-22px) scale(1.05);
+}
+
+.tfa-card:hover .tfa-card-title,
+.tfa-card:hover .tfa-card-desc {
+    transform: translateY(-18px); 
+}
+
+.tfa-card:hover .tfa-card-desc {
+    color: #ffffff;
+}
+
+/* Reveal EXPLORE button */
+.tfa-card:hover .tfa-explore-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.tfa-explore-btn:hover .tfa-explore-icon {
+    transform: translateX(4px);
+}
+
+/* Corner glow / inset effect */
+.tfa-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(130deg, rgba(255,255,255,.18), transparent 45%);
+    opacity: 0;
+    transition: opacity .45s;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.tfa-card:hover::before {
+    opacity: 1;
+}
+
+/* External shadow glow effect */
+.tfa-card::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 16px;
+    box-shadow: 0 0 0 rgba(91,131,255,0);
+    transition: box-shadow .4s, background .4s, opacity .4s;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.tfa-card:hover::after {
+    box-shadow: 0 0 35px rgba(153, 68, 222, .28);
+    background: transparent linear-gradient(145deg, #9944DE 0%, #448FFF 100%) 0% 0% no-repeat padding-box;
+    border-radius: 12px;
+    opacity: 0.62;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 1200px) {
+    .tfa-grid {
+        grid-template-columns: repeat(3, 1fr);
+        justify-content: center;
+    }
+}
+
+@media (max-width: 900px) {
+    .tfa-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .tfa-section {
+        padding: 50px 0;
+    }
+    .tfa-main-title {
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
+    .tfa-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .tfa-card {
+        aspect-ratio: auto;
+        height: 320px;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    .tfa-card-content {
+        padding: 20px;
+    }
+}

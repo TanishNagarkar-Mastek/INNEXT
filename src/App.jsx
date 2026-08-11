@@ -5,6 +5,9 @@ import Lenis from 'lenis';
 import ProductsBorn from "./pages/ProductsBorn"; 
 import ConnectedEnterprise from './pages/ConnectedEnterprise';
 import ProjectDeepBlue from './pages/ProjectDeepBlue';
+import PartnerInnext from './pages/PartnerInnext';
+import IpGovernance from './pages/IpGovernance';
+
 function App() {
   useEffect(() => {
 
@@ -35,6 +38,9 @@ function App() {
         <Route path="/products-born-in-innext" element={<ProductsBorn />} />
         <Route path="/connected-enterprise" element={<ConnectedEnterprise />} />
         <Route path="/project-deep-blue" element={<ProjectDeepBlue />} />
+        <Route path="/partner-with-innext" element={<PartnerInnext />} />
+        <Route path="/ip-governance" element={<IpGovernance />} />
+       
       </Routes>
     </Router>
   );

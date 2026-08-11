@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Titillium+Web:wght@700&display=swap');
+
+.bf-section {
+    width: 100%;
+    padding: 50px 24px; /* Reduced vertical padding for a sleeker look */
+    background-color: #FFFFFF;
+}
+
+.bf-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bf-header {
+    text-align: center;
+    margin-bottom: 45px; /* Reduced gap between header and grid */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Fixed Main Title Styling */
+.bf-title {
+    font: normal normal bold 32px/1.3 "Titillium Web", sans-serif; /* Fixed the 100px line-height bloat */
+    letter-spacing: 0px;
+    color: #000000;
+    text-transform: uppercase;
+    margin: 0 0 12px 0; /* Natural spacing */
+}
+
+/* Sleeker Subtitle */
+.bf-subtitle {
+    text-align: center;
+    font: normal normal 500 16px/26px "Poppins", sans-serif; /* Slightly smaller text for better proportion */
+    letter-spacing: 0px;
+    color: #333333;
+    margin: 0; /* Removed hacky negative margin */
+    max-width: 900px;
+}
+
+/* Grid Layout */
+.bf-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px; /* Tighter gap */
+    width: 100%;
+}
+
+.bf-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Scaled Down Compact Icon */
+.bf-icon-wrapper {
+    width: 70px; /* Reduced from 86px */
+    height: 70px; /* Reduced from 86px */
+    background-color: #6111A2;
+    color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px; /* Scaled down icon size */
+    margin-bottom: 18px; /* Tighter spacing below icon */
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover State with slight lift */
+.bf-item:hover .bf-icon-wrapper {
+    background-color: #E9D5FF;
+    color: #6111A2;
+    transform: translateY(-4px); /* Adds a premium hover feel */
+}
+
+/* Sleeker Item Title */
+.bf-item-title {
+    text-align: center;
+    font: normal normal 600 17px/25px "Poppins", sans-serif;
+    color: #0D0D0D;
+    margin: 0 0 8px 0; /* Tighter gap below title */
+}
+
+/* Compact Item Description */
+.bf-item-desc {
+    text-align: center;
+    font: normal normal 400 14px/22px "Poppins", sans-serif; /* Adjusted to 14px for better stacking */
+    color: #3C3C3C;
+    margin: 0;
+    max-width: 260px; /* Keeps paragraph block neat and centered */
+}
+
+/* Responsive Breakdown */
+@media (max-width: 1024px) {
+    .bf-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 30px;
+    }
+    .bf-title {
+        font: normal normal bold 28px/1.3 "Titillium Web", sans-serif;
+    }
+}
+
+@media (max-width: 600px) {
+    .bf-section {
+        padding: 40px 20px;
+    }
+    .bf-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+    .bf-title {
+        font-size: 24px;
+    }
+    .bf-subtitle {
+        font-size: 15px;
+    }
+}

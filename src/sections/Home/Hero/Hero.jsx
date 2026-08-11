@@ -44,9 +44,11 @@ function Hero() {
               EXPLORE ECOSYSTEM <span>→</span>
             </button>
             </Link>
+            <Link to="/partner-with-innext">
             <button className="hero-btn hero-btn-secondary">
               PARTNER WITH INNEXT <span>→</span>
             </button>
+            </Link>
           </div>
         </div>
       </div>

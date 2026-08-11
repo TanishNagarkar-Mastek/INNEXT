@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Titillium+Web:wght@400;600;700&display=swap');
+
+.eip-section {
+    width: 100%;
+    /* 🟢 REDUCED: Padding tight kar di */
+    padding: 40px 0 50px; 
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+}
+
+.eip-container {
+    /* 🟢 ALIGNMENT FIX: Upar wale sections se match karne ke liye 1050px kiya */
+    max-width: 1050px; 
+    width: 92%; 
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* 🟢 REDUCED: Dono columns ke beech ka gap */
+    gap: 40px; 
+}
+
+/* Left Content Styles */
+.eip-content {
+    flex: 1;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Title Specs */
+.eip-title {
+    text-align: left;
+    font-family: "Titillium Web", sans-serif;
+    font-weight: 600;
+    /* 🟢 SCALED DOWN: 45px se chhota karke fluid banaya */
+    font-size: clamp(24px, 3vw, 32px); 
+    line-height: 1.2;
+    letter-spacing: 0px;
+    color: #020202;
+    text-transform: uppercase;
+    margin: 0 0 12px 0;
+}
+
+/* Purple Line Below Title */
+.eip-divider {
+    /* 🟢 SCALED DOWN */
+    width: 70px; 
+    height: 3px;
+    background-color: #6111A2;
+    margin-bottom: 16px;
+    border-radius: 2px;
+}
+
+/* Description Specs */
+.eip-desc {
+    text-align: left;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    /* 🟢 SCALED DOWN: Text ko compact aur crisp kiya */
+    font-size: clamp(13px, 1.5vw, 15px); 
+    line-height: 1.6;
+    color: #3C3C3C;
+    margin: 0 0 30px 0;
+}
+
+/* Button Specs */
+.eip-btn {
+    background: transparent linear-gradient(284deg, #6111A2 0%, #9944DE 100%) 0% 0% no-repeat padding-box;
+    border-radius: 6px; 
+    /* 🟢 REDUCED: Button ki padding kam kardi */
+    padding: 12px 24px; 
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(45, 57, 111, 0.15);
+    transition: all 0.3s ease;
+}
+
+.eip-btn:hover {
+    background: #2D396F;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(45, 57, 111, 0.25);
+}
+
+.eip-btn span {
+    font-family: "Titillium Web", sans-serif;
+    font-weight: bold;
+    /* 🟢 SCALED DOWN: Font 18px se 14px kar diya */
+    font-size: 14px; 
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+.eip-btn-icon {
+    color: #FFFFFF;
+    font-size: 16px; /* Icon size chhota kiya */
+    transition: transform 0.3s ease;
+}
+
+.eip-btn:hover .eip-btn-icon {
+    transform: translateX(4px); 
+}
+
+/* Right Image Styles */
+.eip-image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.eip-image {
+    /* 🟢 REDUCED: Image bohot badi na lage isliye thoda restrict kiya */
+    max-width: 85%; 
+    height: auto;
+    object-fit: contain;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .eip-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    .eip-content {
+        align-items: center; 
+        max-width: 100%;
+    }
+    
+    .eip-title {
+        text-align: center;
+    }
+    
+    .eip-desc {
+        text-align: center;
+    }
+    
+    .eip-image-wrapper {
+        justify-content: center;
+    }
+    
+    .eip-image {
+        max-width: 80%; /* Center hone pe image ko balanced rakhega */
+    }
+}
+
+@media (max-width: 576px) {
+    .eip-section {
+        padding: 30px 0;
+    }
+    
+    .eip-title {
+        font-size: 24px;
+    }
+    
+    .eip-desc {
+        font-size: 14px;
+    }
+    
+    .eip-btn {
+        padding: 10px 20px;
+    }
+    
+    .eip-btn span {
+        font-size: 13px;
+    }
+}

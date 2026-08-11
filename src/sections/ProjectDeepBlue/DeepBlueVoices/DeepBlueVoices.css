@@ -14,10 +14,11 @@
     font: normal normal bold 32px/100px Titillium Web;
     font-size: 32px;
     font-weight: 700;
-    color: #2a3a84;
+    color: #020202;
     margin: 0;
     position: relative;
     display: inline-block;
+    text-transform: uppercase;
 }
 
 .pdb-voices-heading::after {
@@ -28,7 +29,7 @@
     transform: translateX(-50%);
     width: 30px;
     height: 3px;
-    background-color: #2563EB;
+    background-color: #9944DE;
     border-radius: 2px;
 }
 
@@ -87,16 +88,16 @@
     font-family: Arial, sans-serif;
     font-size: 50px;
     font-weight: 900;
-    color: #2563EB;
+    color: #9944DE;
     line-height: 0.8;
-    margin-top: 5px;
+    margin-top: -10px;
 }
 
 .pdb-voice-text {
     font: normal normal medium 18px/27px Poppins;
     font-size: 15px;
     line-height: 1.6;
-    color: #2a3a84;
+    color: #0D0D0D;
     font-weight: 500;
     margin: 0;
     text-align: left;
@@ -127,7 +128,7 @@
     font: normal normal 600 16px/25px Poppins;
     font-size: 14px;
     font-weight: 700;
-    color: #2a3a84;
+    color: #0D0D0D;
     margin: 0 0 4px 0;
     text-align: left;
     width: 100%;
@@ -136,7 +137,7 @@
 .pdb-author-info p {
     font: normal normal 600 16px/25px Poppins;
     font-size: 13px;
-    color: #64748B;
+    color: #0D0D0D;
     margin: 0;
     text-align: left;
     width: 100%;
@@ -188,7 +189,7 @@
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background-color: #DBEAFE;
+    background-color: #E6E6E6;
     border: none;
     cursor: pointer;
     transition: all 0.3s ease;
@@ -196,7 +197,7 @@
 }
 
 .pdb-voice-dot.active {
-    background-color: #2a3a84;
+    background-color: #BEBEBE;
     width: 10px;
     height: 10px;
 }

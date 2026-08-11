@@ -14,10 +14,11 @@
     font: normal normal bold 32px/100px Titillium Web;
     font-size: 36px;
     font-weight: 700;
-    color:#2a3a84;
+    color:#000000;
     position: relative;
     display: inline-block;
     margin: 0;
+    text-transform: uppercase;
 }
 
 .pdb-explore-heading::after {
@@ -28,7 +29,7 @@
     transform: translateX(-50%);
     width: 40px;
     height: 3px;
-    background-color: #2563EB;
+    background-color: #6111A2;
     border-radius: 2px;
 }
 
@@ -63,8 +64,8 @@
     width: 64px;
     height: 64px;
     border-radius: 50%;
-    background-color: #EFF6FF;
-    color: #2a3a84;
+    background-color: #6111A2;
+    color: white;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -77,10 +78,11 @@
     font: normal normal bold 18px/26px Titillium Web;
     font-size: 16px;
     font-weight: 700;
-    color: #2a3a84;
+    color: #000000;
     margin: 0 0 12px 0;
     line-height: 1.4;
     min-height: 44px;
+    
 }
 
 .pdb-explore-desc {
@@ -93,9 +95,9 @@
 
 .pdb-explore-card:hover .pdb-explore-icon-wrap {
     transform: translateY(-8px);
-    background-color: #2a3a84;
+    background-color: #DEB5FF;
     color: #FFFFFF;
-    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.3);
+    box-shadow: 0 12px 24px rgba(66, 43, 71, 0.3);
 }
 
 @media (max-width: 1024px) {
