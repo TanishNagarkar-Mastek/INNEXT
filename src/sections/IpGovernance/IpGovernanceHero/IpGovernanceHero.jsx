@@ -70,8 +70,8 @@ const IpGovernanceHero = () => {
 
         {/* Main Headings */}
         <h1 className="ipgh-main-title">
-          INNOVATE TOGETHER. <br />
-          <span className="ipgh-title-highlight">TRANSFORM TOGETHER.</span>
+          PROTECT WHAT YOU CREATE.<br />
+          <span className="ipgh-title-highlight">MAXIMIZE WHAT IT BECOMES.</span>
         </h1>
 
         {/* Description */}
