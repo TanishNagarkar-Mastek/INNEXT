@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Titillium+Web:wght@700&display=swap');
+
+.if-section {
+    width: 100%;
+    /* 🟢 REDUCED: Padding ko thoda tight kiya */
+    padding: 60px 0; 
+    background-color: #FFFFFF;
+}
+
+.if-container {
+    /* 🟢 LINEAR ALIGNMENT: Ise ghata kar 1050px kiya taaki baaki sections ke sath align ho */
+    max-width: 1050px; 
+    width: 92%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.if-header {
+    text-align: center;
+    /* 🟢 REDUCED: Title ke baad gap thoda kam kiya */
+    margin-bottom: 50px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Main Title */
+.if-main-title {
+    text-align: center;
+    font-family: "Titillium Web", sans-serif;
+    font-weight: bold;
+    font-size: clamp(24px, 3.5vw, 28px); /* 🟢 Slightly smaller main title */
+    line-height: 1.2;
+    color: #000000;
+    text-transform: uppercase;
+    margin: 0 0 12px 0; 
+}
+
+/* Main Description */
+.if-main-desc {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: clamp(14px, 1.5vw, 16px); /* 🟢 Smaller font for compact look */
+    line-height: 1.5;
+    color: #000000;
+    margin: 0;
+    max-width: 850px; /* Constrained for better wrapping */
+}
+
+/* 🟢 EXACT 5-ITEM LAYOUT */
+.if-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    /* 🟢 REDUCED: Grid gap tight kiya (30px se 20px) */
+    gap: 20px; 
+    width: 100%;
+}
+
+.if-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    /* 5 items per line with smaller gap math */
+    flex: 0 1 calc(20% - 20px); 
+    /* 🟢 REDUCED: Min-width choti kardi taaki 1050px container me fit aaye */
+    min-width: 160px; 
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.if-item:hover {
+    transform: translateY(-4px);
+}
+
+/* 🟢 ICON CIRCLE (Scaled Down) */
+.if-icon-wrapper {
+    /* 🟢 REDUCED: Circle ko 75px se 60px kiya */
+    width: 60px; 
+    height: 60px;
+    background-color: #6111A2; 
+    color: #FFFFFF;
+    border-radius: 50%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* 🟢 REDUCED: Icon size chota kiya */
+    font-size: 26px; 
+    margin-bottom: 15px; 
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover State */
+.if-item:hover .if-icon-wrapper {
+    background-color: #DEB5FF; 
+    color: #6111A2; 
+    box-shadow: 0 6px 15px rgba(97, 17, 162, 0.2);
+}
+
+/* Item Title */
+.if-item-title {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600; 
+    /* 🟢 REDUCED: Font size compact kiya */
+    font-size: 15px; 
+    line-height: 1.4; 
+    color: #0D0D0D;
+    margin: 0 0 8px 0;
+}
+
+/* Item Description */
+.if-item-desc {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500; 
+    /* 🟢 REDUCED: Font thoda aur chota kiya sleekness ke liye */
+    font-size: 12px; 
+    line-height: 1.5; 
+    color: #3C3C3C; 
+    margin: 0;
+}
+
+/* Responsive Breakdown */
+@media (max-width: 1024px) {
+    .if-item {
+        /* Tablet pe 3 items ek line mein */
+        flex: 0 1 calc(33.333% - 20px); 
+    }
+}
+
+@media (max-width: 768px) {
+    .if-item {
+        /* Mobile pe 2 items ek line mein */
+        flex: 0 1 calc(50% - 20px); 
+    }
+}
+
+@media (max-width: 480px) {
+    .if-section {
+        padding: 40px 0;
+    }
+    .if-header {
+        margin-bottom: 35px;
+    }
+    .if-item {
+        /* Chote phone pe 1 item per line */
+        flex: 0 1 100%; 
+    }
+}

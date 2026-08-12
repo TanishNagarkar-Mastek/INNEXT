@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Titillium+Web:wght@700&display=swap');
+
+.ldr-section {
+    width: 100%;
+    /* 🟢 REDUCED: Padding tight kar di (80px se 50px) */
+    padding: 50px 0; 
+    background-color: #FFFFFF;
+}
+
+.ldr-container {
+    /* 🟢 LINEAR ALIGNMENT: Max width reduce karke standard 1080px kiya */
+    max-width: 1080px; 
+    width: 92%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ldr-header {
+    text-align: center;
+    /* 🟢 REDUCED: Header ke baad gap kam kiya */
+    margin-bottom: 40px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Main Title */
+.ldr-main-title {
+    text-align: center;
+    font-family: "Titillium Web", sans-serif;
+    font-weight: bold;
+    /* 🟢 COMPACT: Main font thoda chota kiya */
+    font-size: clamp(22px, 3vw, 28px); 
+    line-height: 1.2;
+    color: #000000;
+    text-transform: uppercase;
+    margin: 0 0 12px 0; 
+}
+
+/* Main Description */
+.ldr-main-desc {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    /* 🟢 COMPACT: Description ka text thoda shrink kiya */
+    font-size: clamp(13px, 1.5vw, 15px); 
+    line-height: 1.5;
+    color: #000000;
+    margin: 0;
+    max-width: 850px; /* Constrained wrap limits */
+}
+
+/* 🟢 5-CARD FLEX LAYOUT */
+.ldr-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    /* 🟢 REDUCED GAP: 20px se 15px kiya taaki cards paas aayein */
+    gap: 15px; 
+    width: 100%;
+}
+
+/* Card Styling */
+.ldr-card {
+    background-color: #FFFFFF;
+    border: 1px solid #EAEAEA;
+    border-radius: 12px;
+    /* 🟢 REDUCED: Card ke andar ki padding kam ki (24px se 18px) */
+    padding: 18px;
+    
+    /* Math for 5 columns: 20% width minus the gap */
+    flex: 0 1 calc(20% - 15px); 
+    /* 🟢 REDUCED MIN-WIDTH: Taaki 5 cards fit ho jayein chote container me */
+    min-width: 180px; 
+    
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ldr-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Card Header (Icon + CTIO) */
+.ldr-card-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.ldr-check-icon {
+    color: #6111A2; 
+    /* 🟢 REDUCED: Icon size chota */
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+/* Abbreviation (CTIO, CEO, etc.) */
+.ldr-abbr {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700; 
+    /* 🟢 REDUCED: Title size compact */
+    font-size: 16px; 
+    color: #0D0D0D;
+    margin: 0;
+}
+
+/* Full Title (Role) */
+.ldr-role {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700; 
+    /* 🟢 REDUCED: Sub-role size */
+    font-size: 13px; 
+    line-height: 1.4;
+    color: #0D0D0D;
+    margin: 0 0 10px 0;
+}
+
+/* Description inside Card */
+.ldr-desc {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500; 
+    /* 🟢 REDUCED: Desc size clean & compact */
+    font-size: 12px; 
+    line-height: 1.5;
+    color: #3C3C3C;
+    margin: 0;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+    .ldr-card {
+        /* Tablet pe 3 columns */
+        flex: 0 1 calc(33.333% - 15px); 
+    }
+}
+
+@media (max-width: 768px) {
+    .ldr-section {
+        padding: 40px 0;
+    }
+    
+    .ldr-card {
+        /* Mobile (mid-size) pe 2 columns */
+        flex: 0 1 calc(50% - 15px); 
+    }
+}
+
+@media (max-width: 480px) {
+    .ldr-card {
+        /* Small mobile pe 1 column */
+        flex: 0 1 100%; 
+    }
+}

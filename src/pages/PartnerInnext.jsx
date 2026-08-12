@@ -10,8 +10,13 @@ import PartnerCTA from "../sections/Home/PartnerCTA/PartnerCTA.jsx";
 import Footer from "../layout/Footer/Footer.jsx";
 const PartnerInnext =()=>{
   useEffect(()=>{
-     window.scrollTo(0,0)
-  },[]);
+        window.scrollTo(0,0)
+         if (window.lenis) {
+            window.lenis.scrollTo(0, {
+                immediate: true,
+      });
+    }
+    },[]);
   return(
     <>
     <Header />

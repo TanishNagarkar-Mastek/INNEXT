@@ -16,8 +16,13 @@ import Footer from '../layout/Footer/Footer.jsx';
 
 const ConnectedEnterprise = () => {
   useEffect(()=>{
-     window.scrollTo(0,0)
-  },[])
+        window.scrollTo(0,0)
+         if (window.lenis) {
+            window.lenis.scrollTo(0, {
+                immediate: true,
+      });
+    }
+    },[]);
   return (
     <>
   

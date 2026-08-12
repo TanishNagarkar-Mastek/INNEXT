@@ -49,7 +49,7 @@ const helpItems = [
     desc: "Invest in ideas that shape tomorrow",
     image: venturesImg,
     icon: venturesIcon,
-    link: "#",
+    link: "/ventures",
   },
 ];
 

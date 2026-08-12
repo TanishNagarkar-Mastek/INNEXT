@@ -72,9 +72,14 @@ const masterData = [
 ];
 
 export default function ProductsBorn() {
-    useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
+    useEffect(()=>{
+        window.scrollTo(0,0)
+         if (window.lenis) {
+            window.lenis.scrollTo(0, {
+                immediate: true,
+      });
+    }
+    },[]);
   const [activeFilter, setActiveFilter] = useState("ALL");
   
   // Yahan Maine state ko empty kar diya hai, ab page load pe sab blank rahega

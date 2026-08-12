@@ -22,7 +22,7 @@ const topLinks = [
   { icon: connectedIcon, title: "Connected Enterprise Services", desc: "Innovative products built for impact across industries.", link: "/connected-enterprise" },
   { icon: deepBlueIcon, title: "Project Deep Blue", desc: "Solve real world business problems with AI-powered solutions.", link: "/project-deep-blue" },
   { icon: ipIcon, title: "IP & Patents", desc: "Protect, manage and maximise your intellectual property.", link: "/ip-governance" },
-  { icon: venturesIcon, title: "Ventures", desc: "Invest in ideas that shape tomorrow.", link: "#" },
+  { icon: venturesIcon, title: "Ventures", desc: "Invest in ideas that shape tomorrow.", link: "/ventures" },
 ];
 
 const midFeatures = [

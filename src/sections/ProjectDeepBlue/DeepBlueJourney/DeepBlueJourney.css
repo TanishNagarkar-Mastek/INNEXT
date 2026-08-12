@@ -45,6 +45,7 @@
     color: #ffffff;
     margin: 0 0 20px 0;
     line-height: 1.2;
+    text-align: left;
 }
 
 .pdb-journey-desc {
@@ -53,6 +54,7 @@
     line-height: 1.7;
     color: #FFFFFF;
     margin: 0 0 32px 0;
+    text-align: left;
 }
 
 .pdb-journey-btn {
