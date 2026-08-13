@@ -29,7 +29,7 @@ const OurVenture = () => {
             </div>
 
             <p className="ov-desc">
-              Volteo Edise is redehnine industrial connectivy with its lot-hiret edge computing platform, enabling real-time data processing, operational intelligence, and scalable device management.
+              Volteo Edge is redefining industrial connectivity with its IoT-first edge computing platform, enabling real-time data processing, operational intelligence, and scalable device management.
             </p>
 
             <ul className="ov-bullets">
