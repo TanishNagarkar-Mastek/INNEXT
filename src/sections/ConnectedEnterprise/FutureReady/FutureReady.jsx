@@ -3,24 +3,19 @@ import { Link } from "react-router-dom";
 import { FiArrowRight } from "react-icons/fi";
 import "./FutureReady.css";
 
-
+// Need only 3 images now
 import dataSilosImg from "../../../assets/images/Connected-Enterprise/dataSilosImg.png";
 import ecosystemsImg from "../../../assets/images/Connected-Enterprise/ecosystemsImg.png";
 import automateImg from "../../../assets/images/Connected-Enterprise/automateImg.png";
-import experiencesImg from "../../../assets/images/Connected-Enterprise/experiencesImg.png";
-import agilityImg from "../../../assets/images/Connected-Enterprise/agilityImg.png";
 
-// Sirf Card 2 aur 5 ke icons import kiye hain (jo tere paas hain)
+// Imported icon for Card 2
 import ecosystemsIcon from "../../../assets/icons/help/enterprise.svg";
-import agilityIcon from "../../../assets/icons/help/ventures.svg";
-
 
 const futureReadyItems = [
   {
-    title: "Break Data Silos",
-    desc: "Unify disparate data across systems and unlock real-time insights.",
+    title: "INDUSTRY 4.0 AT SCALE",
+    desc: "Scaling connected factory technologies globally with a strict focus on quality and throughput.",
     image: dataSilosImg,
-    // Custom SVG for Data Nodes (Card 1)
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="fr-card-icon">
         <circle cx="18" cy="5" r="3"></circle>
@@ -33,18 +28,16 @@ const futureReadyItems = [
     link: "#",
   },
   {
-    title: "Connect Ecosystems",
-    desc: "Seamlessly integrate partners, suppliers, customers and beyond.",
+    title: "DATA FABRIC RESET",
+    desc: "Building a unified data fabric to connect shop-floor telemetry directly to decision engines.",
     image: ecosystemsImg,
-    // Regular Image for Card 2
     icon: <img src={ecosystemsIcon} alt="Connect Ecosystems" className="fr-card-icon" />,
     link: "#",
   },
   {
-    title: "Automate & Orchestrate",
-    desc: "Streamline workflows and accelerate decisions with intelligent automation.",
+    title: "INDUSTRIALIZED AI",
+    desc: "Scaling AI from POCs to production-ready, enterprise-wide intelligent workflows.",
     image: automateImg,
-    // Custom SVG for Gear/Settings (Card 3)
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="fr-card-icon">
         <circle cx="12" cy="12" r="3"></circle>
@@ -52,28 +45,7 @@ const futureReadyItems = [
       </svg>
     ),
     link: "#",
-  },
-  {
-    title: "Enhance Experiences",
-    desc: "Deliver personalised and consistent experiences across every touchpoint.",
-    image: experiencesImg,
-    // Custom SVG for User/Person (Card 4)
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="fr-card-icon">
-        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-        <circle cx="12" cy="7" r="4"></circle>
-      </svg>
-    ),
-    link: "#",
-  },
-  {
-    title: "Drive Business Agility",
-    desc: "Adapt faster, innovate continuously and stay ahead of change.",
-    image: agilityImg,
-    // Regular Image for Card 5
-    icon: <img src={agilityIcon} alt="Drive Business Agility" className="fr-card-icon" />,
-    link: "#",
-  },
+  }
 ];
 
 const FutureReady = () => {
@@ -81,7 +53,7 @@ const FutureReady = () => {
     <section className="fr-section">
       <div className="fr-container">
         <h2 className="fr-heading">
-          A CONNECTED ENTERPRISE IS A FUTURE-READY ENTERPRISE
+          THREE CATALYSTS FOR THE CONNECTED ENTERPRISE
         </h2>
 
         <div className="fr-cards">
@@ -96,8 +68,6 @@ const FutureReady = () => {
               <div className="fr-overlay"></div>
 
               <div className="fr-content">
-                {/* Yahan maine direct React Element render kar diya hai, 
-                    toh wo automatic <img> ya <svg> handle kar lega */}
                 {item.icon}
                 
                 <h3>{item.title}</h3>

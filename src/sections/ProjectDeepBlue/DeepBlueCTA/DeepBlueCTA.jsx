@@ -14,9 +14,9 @@ const DeepBlueCTA = () => {
             </p>
           </div>
           <div className="pdb-cta-action">
-            <a href="#apply" className="pdb-cta-button">
+            <div className="pdb-cta-button">
               Apply Now <FiArrowRight className="pdb-cta-btn-icon" />
-            </a>
+            </div>
           </div>
         </div>
       </div>

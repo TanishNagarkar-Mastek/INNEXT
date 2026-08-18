@@ -2,37 +2,47 @@
 
 .fr-section {
     width: 100%;
-    /* FIX 1: Background transparent kar diya taaki main page ka gradient seamlessly flow kare */
     background: transparent; 
-    padding: 50px 0 90px; /* Thodi padding adjust ki connection flow ke hisaab se */
+    padding: 50px 0 90px; 
 }
 
 .fr-heading {
     font: normal normal bold 32px/100px Titillium Web;
-    font-size: 32px;
+    font-size: clamp(24px, 3vw, 32px); 
     font-weight: bold;
     color: #000000;
     margin-bottom: 40px;
     text-align: center;
+    text-transform: uppercase;
 }
 
 .fr-container {
-    max-width: 1320px;
+    max-width: 1200px; 
     width: 92%;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .fr-cards {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px; /* Thoda wide gap taaki breathability rahe */
     width: 100%;
 }
 
 .fr-card {
     display: block;
     width: 100%;
-    aspect-ratio: 4/5;
+    
+    /* 🟢 KHAI JAGAH BHARNE KE LIYE WIDTH WIDE RAKHI HAI */
+    max-width: 350px; 
+    
+    /* 🟢 THE MAGIC FIX: Aspect ratio hatakar height lock kar di exact pehle wale 5 cards jitni (330px) */
+    height: 330px; 
+    
     text-decoration: none;
     color: #fff;
     overflow: hidden;
@@ -52,11 +62,11 @@
     z-index: 0;
 }
 
-/* DEFAULT OVERLAY (Dark and Premium) */
+/* DEFAULT OVERLAY */
 .fr-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg, rgba(15,22,52,.40) 0%, rgba(15,22,52,.65) 45%, rgba(8,14,40,.90) 100%);
+    background: linear-gradient(180deg, rgba(15,22,52,.40) 0%, rgba(15,22,52,.75) 50%, rgba(8,14,40,.95) 100%);
     transition: background 0.45s ease;
     z-index: 1;
 }
@@ -69,7 +79,8 @@
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 30px 15px;
+    /* Height kam hui hai isliye padding thodi adjust ki */
+    padding: 20px 20px 30px 20px; 
     z-index: 2;
 }
 
@@ -77,17 +88,17 @@
     width: 50px;
     height: 50px;
     object-fit: contain;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
     filter: drop-shadow(0 6px 14px rgba(255,255,255,.15));
     transition: transform 0.4s ease;
 }
 
 .fr-content h3 {
-    font: normal normal bold 18px/28px "Titillium Web", sans-serif !important;
+    font: normal normal bold 18px/26px "Titillium Web", sans-serif !important;
     letter-spacing: 0px;
     color: #FFFFFF;
-    margin: 0 0 8px 0;
-    min-height: 56px; 
+    margin: 0 0 10px 0;
+    text-transform: uppercase;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -95,33 +106,33 @@
 }
 
 .fr-content p {
-    font: normal normal normal 14px/21px "Titillium Web", sans-serif !important;
+    font: normal normal normal 14px/22px "Poppins", sans-serif !important;
     letter-spacing: 0px;
-    color: #FFFFFF;
+    color: #E2E2E2;
     margin: 0;
-    min-height: 42px; 
     display: flex;
     align-items: flex-start;
     justify-content: center;
     transition: transform 0.4s ease, color 0.4s ease;
 }
 
-/* FIX 2: EXPLORE Alignment exactly centered */
+/* EXPLORE BUTTON */
 .fr-explore {
     position: absolute;
-    bottom: 25px;
-    left: 54%;
-    transform: translate(-50%, 20px); /* Center horizontal, push down vertical */
+    bottom: 20px;
+    left: 50%;
+    transform: translate(-50%, 20px); 
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 6px; 
-    font-size: 14px;
+    font-size: 13px;
+    font-family: "Poppins", sans-serif;
     font-weight: 700;
     letter-spacing: 1px;
     text-transform: uppercase;
     color: #FFFFFF;
-    width: max-content; /* Prevent stretching */
+    width: max-content; 
     opacity: 0;
     transition: opacity 0.4s ease, transform 0.4s ease;
 }
@@ -132,10 +143,10 @@
 }
 
 /* ============================
-   HOVER EFFECTS (The Magic)
+   HOVER EFFECTS
 ============================ */
 .fr-card:hover {
-    transform: translateY(-10px);
+    transform: translateY(-8px);
     box-shadow: 0 22px 50px rgba(57,83,255,.18), 0 8px 18px rgba(0,0,0,.08);
 }
 
@@ -143,41 +154,26 @@
     transform: scale(1.08);
 }
 
-/* FIX 3: Bright Lavender/Blue Hover Overlay */
 .fr-card:hover .fr-overlay {
     background: linear-gradient(145deg, rgba(153,68,222,0.85) 0%, rgba(68,143,255,0.85) 100%);
 }
 
-/* Push icon, title, and description slightly UP to make room for EXPLORE */
+/* Icon aur text thoda upar slide hoga taaki bottom me explore dikhe */
 .fr-card:hover .fr-card-icon,
 .fr-card:hover h3,
 .fr-card:hover p {
-    transform: translateY(-16px);
+    transform: translateY(-12px);
 }
 
-/* Slide EXPLORE button into perfect center position */
+.fr-card:hover p {
+    color: #FFFFFF; 
+}
+
 .fr-card:hover .fr-explore {
     opacity: 1;
     transform: translate(-50%, 0); 
 }
 
-/* Elegant light beam effect on hover */
-.fr-card::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(130deg, rgba(255,255,255,.18), transparent 45%);
-    opacity: 0;
-    transition: opacity 0.45s;
-    z-index: 3;
-    pointer-events: none;
-}
-
-.fr-card:hover::before {
-    opacity: 1;
-}
-
-/* Outer Glow Border Effect */
 .fr-card::after {
     content: "";
     position: absolute;
@@ -196,17 +192,15 @@
     opacity: 0.8;
 }
 
-/* Responsive Code */
-@media (max-width: 1200px) {
-    .fr-cards {
-        grid-template-columns: repeat(3, 1fr);
-        justify-content: center;
-    }
-}
-
+/* ============================
+   RESPONSIVE OVERRIDES
+============================ */
 @media (max-width: 900px) {
     .fr-cards {
-        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    .fr-card {
+        max-width: calc(50% - 20px);
     }
 }
 
@@ -215,17 +209,10 @@
         padding: 40px 0;
     }
     .fr-heading {
-        font-size: 26px;
         margin-bottom: 30px;
     }
-    .fr-cards {
-        grid-template-columns: 1fr;
-        gap: 24px;
-    }
     .fr-card {
-        aspect-ratio: auto;
+        max-width: 100%; 
         height: 320px;
-        max-width: 400px;
-        margin: 0 auto;
     }
 }

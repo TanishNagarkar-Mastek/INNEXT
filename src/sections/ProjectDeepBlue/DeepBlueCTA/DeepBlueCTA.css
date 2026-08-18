@@ -70,28 +70,19 @@
     gap: 10px;
     height: 52px; 
     padding: 0 28px; 
-    background: #ffffff;
+    background: rgba(255, 255, 255, 0.7);
     border-radius: 6px;
     color: #9944DE;
     font: normal normal bold 18px/28px "Titillium Web", sans-serif !important;
     text-decoration: none;
     transition: all 0.3s ease;
     white-space: nowrap;
-}
-
-
-.pdb-cta-button:hover {
-   transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    cursor: default;
+    user-select: none;
 }
 
 .pdb-cta-btn-icon {
     font-size: 18px;
-    transition: transform 0.3s ease;
-}
-
-.pdb-cta-button:hover .pdb-cta-btn-icon {
-    transform: translateX(4px);
 }
 
 @media (max-width: 900px) {
