@@ -29,20 +29,15 @@
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 35px; /* Thoda wide gap taaki breathability rahe */
+    gap: 35px;
     width: 100%;
 }
 
 .fr-card {
     display: block;
     width: 100%;
-    
-    /* 🟢 KHAI JAGAH BHARNE KE LIYE WIDTH WIDE RAKHI HAI */
     max-width: 350px; 
-    
-    /* 🟢 THE MAGIC FIX: Aspect ratio hatakar height lock kar di exact pehle wale 5 cards jitni (330px) */
     height: 330px; 
-    
     text-decoration: none;
     color: #fff;
     overflow: hidden;
@@ -62,7 +57,6 @@
     z-index: 0;
 }
 
-/* DEFAULT OVERLAY */
 .fr-overlay {
     position: absolute;
     inset: 0;
@@ -79,7 +73,6 @@
     align-items: center;
     justify-content: center;
     text-align: center;
-    /* Height kam hui hai isliye padding thodi adjust ki */
     padding: 20px 20px 30px 20px; 
     z-index: 2;
 }
@@ -116,7 +109,6 @@
     transition: transform 0.4s ease, color 0.4s ease;
 }
 
-/* EXPLORE BUTTON */
 .fr-explore {
     position: absolute;
     bottom: 20px;
@@ -142,9 +134,6 @@
     margin-top: 1px; 
 }
 
-/* ============================
-   HOVER EFFECTS
-============================ */
 .fr-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 22px 50px rgba(57,83,255,.18), 0 8px 18px rgba(0,0,0,.08);
@@ -158,7 +147,6 @@
     background: linear-gradient(145deg, rgba(153,68,222,0.85) 0%, rgba(68,143,255,0.85) 100%);
 }
 
-/* Icon aur text thoda upar slide hoga taaki bottom me explore dikhe */
 .fr-card:hover .fr-card-icon,
 .fr-card:hover h3,
 .fr-card:hover p {
@@ -192,9 +180,6 @@
     opacity: 0.8;
 }
 
-/* ============================
-   RESPONSIVE OVERRIDES
-============================ */
 @media (max-width: 900px) {
     .fr-cards {
         gap: 20px;
