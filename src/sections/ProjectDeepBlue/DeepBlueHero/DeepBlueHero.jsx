@@ -81,7 +81,7 @@ const DeepBlueHero = () => {
             <form className="pdb-sonar-form" onSubmit={handleEmailSubmit}>
               <input 
                 type="email" 
-                placeholder="Enter your email to get notified about our next dive." 
+                placeholder="Enter your email to get notified." 
                 required 
                 autoFocus
               />
