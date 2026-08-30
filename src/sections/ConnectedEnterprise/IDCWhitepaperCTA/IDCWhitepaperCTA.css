@@ -1,0 +1,363 @@
+.idc-cta-section {
+    padding: 80px 20px;
+    background-color: transparent; 
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.idc-cta-section .container {
+    max-width: 1320px;
+    width: 100%;
+}
+
+.idc-cta-card {
+    border-radius: 20px; 
+    padding: 60px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 380px; 
+    width: 100%;
+    overflow: hidden;
+}
+
+.idc-cta-content {
+    /* 🟢 Set width to restrict text to the left side */
+    max-width: 800px; 
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.idc-cta-title {
+    /* 🟢 Left aligned as requested */
+    text-align: left;
+    font: normal normal bold 35px/43px "Titillium Web", sans-serif;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    margin: 0 0 16px 0;
+}
+
+.idc-cta-desc {
+    /* 🟢 Left aligned as requested */
+    text-align: left;
+    font: normal normal medium 18px/27px "Poppins", sans-serif; 
+    letter-spacing: 0px;
+    color: #FFFFFF;
+    margin: 0 0 32px 0;
+    max-width: 700px;
+    opacity: 1;
+}
+
+.idc-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    /* 🟢 White button with Purple text as requested */
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border-radius: 12px;
+    border: none;
+    padding: 14px 32px;
+    text-align: left;
+    font: normal normal bold 16px/24px "Titillium Web", sans-serif;
+    letter-spacing: 0px;
+    color: #9944DE;
+    text-transform: uppercase;
+    opacity: 1;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.idc-cta-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    /* 🟢 Slight off-white hover effect */
+    background-color: #F8F8F8;
+}
+
+.idc-btn-arrow {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.idc-cta-btn:hover .idc-btn-arrow {
+    transform: translateX(4px);
+}
+
+.idc-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(5px);
+    z-index: 999999; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    animation: fadeInModal 0.3s ease forwards;
+}
+
+@keyframes fadeInModal {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.idc-modal-content {
+    background: #FFFFFF;
+    width: 100%;
+    max-width: 520px;
+    border-radius: 16px;
+    padding: 30px;
+    font-family: "Inter", sans-serif;
+    position: relative;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.3);
+    animation: slideUpModal 0.4s ease forwards;
+    box-sizing: border-box; 
+}
+
+@keyframes slideUpModal {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.idc-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px; 
+}
+
+.idc-modal-header-left {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.idc-modal-icon-wrapper {
+    width: 48px;
+    height: 48px;
+    background-color: #F3E8FF;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.idc-modal-main-icon {
+    font-size: 24px;
+    color: #6111A2;
+}
+
+.idc-modal-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #111827;
+    margin: 0 0 6px 0;
+}
+
+.idc-modal-subtitle {
+    font-size: 13px;
+    color: #6B7280;
+    margin: 0;
+}
+
+.idc-modal-close {
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    color: #9CA3AF;
+    cursor: pointer;
+    transition: color 0.2s;
+    padding: 0;
+}
+
+.idc-modal-close:hover {
+    color: #111827;
+}
+
+.idc-modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px; 
+}
+
+.idc-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.idc-form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.idc-req {
+    color: #EF4444;
+}
+
+.idc-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    padding: 12px 14px; 
+    background: #FFFFFF;
+    transition: all 0.2s;
+}
+
+.idc-input-wrapper:focus-within {
+    border-color: #6111A2;
+    box-shadow: 0 0 0 3px rgba(97, 17, 162, 0.1);
+}
+
+.idc-input-icon {
+    color: #6111A2;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.idc-input-wrapper input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    color: #111827;
+}
+
+.idc-input-wrapper input::placeholder {
+    color: #9CA3AF;
+}
+
+.idc-modal-remark {
+    background-color: #F9FAFB;
+    border: 1px solid #E5E7EB;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 12.5px; 
+    color: #4B5563;
+    line-height: 1.5;
+    margin-top: 4px;
+}
+
+.idc-modal-remark strong {
+    color: #374151;
+}
+
+.idc-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin-top: 8px;
+    padding-top: 16px;
+    border-top: 1px solid #E5E7EB;
+}
+
+.idc-btn-cancel {
+    background: #FFFFFF;
+    border: 1px solid #D1D5DB;
+    color: #374151;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.idc-btn-cancel:hover {
+    background: #F9FAFB;
+    color: #111827;
+}
+
+.idc-btn-submit {
+    background: #6111A2;
+    border: none;
+    color: #FFFFFF;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.idc-btn-submit:hover {
+    background: #4C0D82;
+}
+
+.idc-submit-arrow {
+    font-size: 16px;
+    transition: transform 0.2s;
+}
+
+.idc-btn-submit:hover .idc-submit-arrow {
+    transform: translateX(3px);
+}
+
+@media (max-width: 900px) {
+    .idc-cta-card {
+        padding: 40px;
+    }
+    .idc-cta-title {
+        font-size: 28px;
+        line-height: 36px;
+    }
+    .idc-cta-desc {
+        font-size: 16px;
+        line-height: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .idc-cta-section {
+        padding: 50px 15px;
+    }
+    .idc-cta-card {
+        padding: 40px 20px;
+        align-items: center;
+        text-align: center;
+    }
+    .idc-cta-content {
+        align-items: center;
+    }
+    .idc-cta-title, .idc-cta-desc {
+        text-align: center;
+    }
+    .idc-cta-title {
+        font-size: 24px;
+        line-height: 32px;
+    }
+    .idc-modal-content {
+        padding: 24px 20px;
+    }
+    .idc-modal-actions {
+        flex-direction: column-reverse;
+    }
+    .idc-btn-cancel, .idc-btn-submit {
+        width: 100%;
+        justify-content: center;
+    }
+}

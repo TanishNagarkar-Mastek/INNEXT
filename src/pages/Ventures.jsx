@@ -5,7 +5,7 @@ import VenturesStats from "../sections/Ventures/VenturesStats/VenturesStats.jsx"
 import InvestmentFocus from "../sections/Ventures/InvestmentFocus/InvestmentFocus.jsx";
 import OurVenture from "../sections/Ventures/OurVenture/OurVenture.jsx";
 import LeadershipInnovation from "../sections/Ventures/LeadershipInnovation/LeadershipInnovation.jsx";
-import PartnerCTA from "../sections/Home/PartnerCTA/PartnerCTA";
+import VenturesBottomCTA from "../sections/Ventures/VenturesBottomCTA/VenturesBottomCTA.jsx";
 import Footer from "../layout/Footer/Footer";
 
 const Ventures= ()=>{
@@ -25,7 +25,7 @@ const Ventures= ()=>{
         <InvestmentFocus />
         <OurVenture />
         <LeadershipInnovation />
-        <PartnerCTA />
+        <VenturesBottomCTA />
         <Footer />
         </>
     );

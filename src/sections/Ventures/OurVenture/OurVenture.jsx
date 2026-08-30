@@ -1,65 +1,28 @@
-import React, { useRef } from 'react';
-import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
+import React from 'react';
 import { FaCheckCircle } from 'react-icons/fa';
 import { FiArrowRight } from 'react-icons/fi';
+import ScrollReveal from '../../../components/animations/ScrollReveal';
 import './OurVenture.css';
 import volteoThumbnail from '../../../assets/images/ventures/volteo-video-thumbnail.png';
 
 const OurVenture = () => {
-  const containerRef = useRef(null);
-
-  const { scrollYProgress } = useScroll({
-    target: containerRef,
-    offset: ["start start", "end end"]
-  });
-
-  const smoothProgress = useSpring(scrollYProgress, { 
-    stiffness: 100, 
-    damping: 25, 
-    mass: 0.5 
-  });
-
-  const line1Op = useTransform(smoothProgress, [0.0, 0.1], [0, 1]);
-  const line1Y = useTransform(smoothProgress, [0.0, 0.1], [30, 0]);
-
-  const line2Op = useTransform(smoothProgress, [0.1, 0.2], [0, 1]);
-  const line2Y = useTransform(smoothProgress, [0.1, 0.2], [30, 0]);
-
-  const line3Op = useTransform(smoothProgress, [0.2, 0.3], [0, 1]);
-  const line3Y = useTransform(smoothProgress, [0.2, 0.3], [30, 0]);
-
-  const textGroupOp = useTransform(smoothProgress, [0.4, 0.55], [1, 0]);
-  const textGroupY = useTransform(smoothProgress, [0.4, 0.55], [0, -40]);
-
-  const cardOp = useTransform(smoothProgress, [0.6, 0.8], [0, 1]);
-  const cardY = useTransform(smoothProgress, [0.6, 0.8], [60, 0]);
-
   return (
-    <section className="ov-section" ref={containerRef}>
-      <div className="ov-sticky-wrapper">
-        <div className="ov-container">
-          
-          <motion.div 
-            className="ov-text-layer"
-            style={{ opacity: textGroupOp, y: textGroupY }}
-          >
+    <section className="ov-section">
+      <div className="ov-container">
+        
+        <ScrollReveal>
+          <div className="ov-text-layer">
             <h2 className="ov-intro-text">
-              <motion.div style={{ opacity: line1Op, y: line1Y, paddingBottom: '12px' }}>
-                Too early? That’s the point.
-              </motion.div>
-              <motion.div style={{ opacity: line2Op, y: line2Y, paddingBottom: '12px' }}>
-                Backing tomorrow’s big ideas while they’re still called <span className="crazy-text">“crazy.”</span>
-              </motion.div>
-              <motion.div style={{ opacity: line3Op, y: line3Y }} className="ov-highlight">
-                Seed to Series A.
-              </motion.div>
+              We invest in <span className='h-ov-intro-text'>Seed / Pre-Series A </span>
+              and Series A startups across the globe
+              that are building transformative solutions
+              in the technologies of tomorrow.
             </h2>
-          </motion.div>
+          </div>
+        </ScrollReveal>
 
-          <motion.div 
-            className="ov-card-layer"
-            style={{ opacity: cardOp, y: cardY }}
-          >
+        <ScrollReveal>
+          <div className="ov-card-layer">
             <div className="ov-card">
               <div className="ov-left-col">
                 <div className="ov-overline">
@@ -100,9 +63,9 @@ const OurVenture = () => {
                 <img src={volteoThumbnail} alt="Volteo Edge Video" className="ov-thumbnail" />
               </div>
             </div>
-          </motion.div>
+          </div>
+        </ScrollReveal>
 
-        </div>
       </div>
     </section>
   );

@@ -96,8 +96,9 @@ const LeadershipInnovation = () => {
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.7, ease: "easeOut" }}
         >
-          We don’t just write checks.<br />
-          <span className="ldr-highlight">We roll up our sleeves.</span>
+Our leadership team invests their <span className="ldr-highlight">time</span>, <span className="ldr-highlight">mentorship</span>,  and <span className="ldr-highlight">operational skills </span>to help
+your business scale to its full potential.<br />
+         
         </motion.h2>
 
         <div className="ldr-overline">OUR INVESTMENT OFFICES</div>
@@ -141,9 +142,7 @@ const LeadershipInnovation = () => {
         </div>
 
         <div className="ldr-controls">
-          <button className="ldr-btn-nav" onClick={handlePrev}>
-            <FiArrowLeft />
-          </button>
+          
           
           <div className="ldr-dots">
             {leadershipData.map((_, index) => (
@@ -155,9 +154,7 @@ const LeadershipInnovation = () => {
             ))}
           </div>
 
-          <button className="ldr-btn-nav" onClick={handleNext}>
-            <FiArrowRight />
-          </button>
+          
         </div>
         
       </div>

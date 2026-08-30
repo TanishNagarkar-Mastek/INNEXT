@@ -1,9 +1,13 @@
+import React, { useState } from 'react';
 import { FiPlayCircle } from 'react-icons/fi';
 import { FaPlay } from 'react-icons/fa';
+import thumbnail from '../../../assets/images/Deep-Blue/Deep-Blue-thumbnail.png';
 import './DeepBlueJourney.css';
-import videoThumb from '../../../assets/images/hero-bg.png'; 
 
 const DeepBlueJourney = () => {
+  const [isPlaying, setIsPlaying] = useState(false);
+  const videoId = "2Gv5jEFAL_Y";
+
   return (
     <section className="pdb-journey-section">
       <div className="container">
@@ -14,24 +18,36 @@ const DeepBlueJourney = () => {
             <p className="pdb-journey-desc">
               Watch how Project Deep Blue inspires young innovators to think beyond boundaries and create solutions that shape a better future.
             </p>
-            <button className="pdb-journey-btn">
+            <button className="pdb-journey-btn" onClick={() => setIsPlaying(true)}>
               Watch the Story <FiPlayCircle className="pdb-btn-icon" />
             </button>
           </div>
           
           <div className="pdb-journey-video-wrapper">
-            <img src={videoThumb} alt="Project Deep Blue Journey" className="pdb-video-thumb" />
-            <div className="pdb-video-overlay">
-              <button className="pdb-play-button">
-                <FaPlay className="pdb-play-icon" />
-              </button>
-            </div>
-            <div className="pdb-video-controls-mock">
-              <div className="pdb-progress-bar">
-                <div className="pdb-progress-fill"></div>
-                <div className="pdb-progress-thumb"></div>
-              </div>
-            </div>
+            {isPlaying ? (
+              <iframe 
+                className="pdb-youtube-iframe"
+                src={`https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`}
+                title="Project Deep Blue Journey"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowFullScreen
+              ></iframe>
+            ) : (
+              <>
+                <img 
+                  src={thumbnail} 
+                  alt="Project Deep Blue Journey" 
+                  className="pdb-video-thumb" 
+                />
+                <div className="pdb-video-overlay" onClick={() => setIsPlaying(true)}>
+                  <button className="pdb-play-button">
+                    <FaPlay className="pdb-play-icon" />
+                  </button>
+                </div>
+                
+               
+              </>
+            )}
           </div>
         </div>
       </div>

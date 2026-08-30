@@ -142,15 +142,25 @@
     width: 35px;
     height: 3px;
     background-color: #4A148C;
-    margin: 18px 0 24px 0;
+    margin: 18px 0 20px 0;
+}
+
+.if-item-question {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 1.5;
+    color: #FFFFFF;
+    margin: 0 0 12px 0;
+    max-width: 90%;
 }
 
 .if-item-desc {
     font-family: "Poppins", sans-serif;
     font-weight: 400;
-    font-size: 15px;
+    font-size: 14px;
     line-height: 1.6;
-    color: #E2E8F0;
+    color: #9CA3AF;
     margin: 0;
     max-width: 90%;
 }
@@ -221,9 +231,15 @@
         font-size: 28px;
     }
 
+    .if-item-question {
+        font-size: 15px;
+        margin-bottom: 8px;
+        max-width: 100%;
+    }
+
     .if-item-desc {
         max-width: 100%;
-        font-size: 14px;
+        font-size: 13px;
     }
 
     .if-progress-dots {

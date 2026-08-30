@@ -1,7 +1,7 @@
 import "./Hero.css";
 import { Link } from "react-router-dom";
 import heroTitleImg from "../../../assets/images/INNEXT-Title (3).png";
-import maze from "../../../assets/videos/maze.mp4"
+import maze from "../../../assets/videos/maze-dark.mp4"
 
 function Hero() {
   return (

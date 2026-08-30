@@ -44,7 +44,7 @@ const FutureReady = () => {
     <section className="fr-section">
       <div className="fr-container">
         <h2 className="fr-heading">
-          THREE CATALYSTS FOR THE CONNECTED ENTERPRISE
+          Industry 4.0 and AI, wired into your operations
         </h2>
 
         <div className="fr-cards">
@@ -63,10 +63,7 @@ const FutureReady = () => {
                 
                 <h3>{item.title}</h3>
                 <p>{item.desc}</p>
-                <div className="fr-explore">
-                  <span>EXPLORE</span>
-                  <FiArrowRight />
-                </div>
+                
               </div>
             </Link>
           ))}

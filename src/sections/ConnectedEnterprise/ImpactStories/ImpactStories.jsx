@@ -26,18 +26,17 @@ const successStories = [
   {
     image: storyImg1,
     title: "Driving Industry 4.0 with Mastek's Connected Enterprise Solutions",
-    link: "#"
+    link: "https://blog.mastek.com/driving-industry-4-0-with-connected-enterprise-solutions"
   },
   {
     image: storyImg2,
-    // FIX 1: Tera naya bada wala text yahan add kar diya hai
     title: "Convergence of IT and OT: Revolutionizing Factory Automation, Predictive Maintenance, and Analytics in Manufacturing",
-    link: "#"
+    link: "https://blog.mastek.com/convergence-of-it-and-ot-in-manufacturing"
   },
   {
     image: storyImg3,
     title: "Understanding the Need for Unified Namespace (UNS) in Industrial IoT",
-    link: "#"
+    link: "https://blog.mastek.com/unified-namespace-uns-in-industrial-iot"
   }
 ];
 
@@ -94,7 +93,13 @@ const ImpactStories = () => {
           
           <div className="stories-grid">
             {successStories.map((story, index) => (
-              <a href={story.link} className="story-card" key={index}>
+              <a 
+                href={story.link} 
+                className="story-card" 
+                key={index}
+                target="_blank" 
+                rel="noopener noreferrer"
+              >
                 <div className="story-img-wrapper">
                   <img src={story.image} alt={story.title} />
                 </div>

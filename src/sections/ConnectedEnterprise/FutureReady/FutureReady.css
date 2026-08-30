@@ -1,17 +1,15 @@
-/* src/sections/ConnectedEnterprise/FutureReady/FutureReady.css */
-
 .fr-section {
     width: 100%;
     background: transparent; 
-    padding: 50px 0 90px; 
+    padding: 40px 0 60px; 
 }
 
 .fr-heading {
-    font: normal normal bold 32px/100px Titillium Web;
-    font-size: clamp(24px, 3vw, 32px); 
+    font: normal normal bold 28px/1.2 "Titillium Web", sans-serif;
+    font-size: clamp(22px, 2.5vw, 28px); 
     font-weight: bold;
     color: #000000;
-    margin-bottom: 40px;
+    margin-bottom: 35px; 
     text-align: center;
     text-transform: uppercase;
 }
@@ -29,15 +27,15 @@
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 35px;
+    gap: 25px; 
     width: 100%;
 }
 
 .fr-card {
     display: block;
     width: 100%;
-    max-width: 350px; 
-    height: 330px; 
+    max-width: 320px; 
+    height: 280px; 
     text-decoration: none;
     color: #fff;
     overflow: hidden;
@@ -73,13 +71,13 @@
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 20px 20px 30px 20px; 
+    padding: 20px; 
     z-index: 2;
 }
 
 .fr-card-icon {
-    width: 50px;
-    height: 50px;
+    width: 44px; 
+    height: 44px;
     object-fit: contain;
     margin-bottom: 12px;
     filter: drop-shadow(0 6px 14px rgba(255,255,255,.15));
@@ -87,10 +85,10 @@
 }
 
 .fr-content h3 {
-    font: normal normal bold 18px/26px "Titillium Web", sans-serif !important;
+    font: normal normal bold 17px/24px "Titillium Web", sans-serif !important; 
     letter-spacing: 0px;
     color: #FFFFFF;
-    margin: 0 0 10px 0;
+    margin: 0 0 8px 0;
     text-transform: uppercase;
     display: flex;
     align-items: center;
@@ -99,7 +97,7 @@
 }
 
 .fr-content p {
-    font: normal normal normal 14px/22px "Poppins", sans-serif !important;
+    font: normal normal normal 13px/20px "Poppins", sans-serif !important; 
     letter-spacing: 0px;
     color: #E2E2E2;
     margin: 0;
@@ -107,31 +105,6 @@
     align-items: flex-start;
     justify-content: center;
     transition: transform 0.4s ease, color 0.4s ease;
-}
-
-.fr-explore {
-    position: absolute;
-    bottom: 20px;
-    left: 50%;
-    transform: translate(-50%, 20px); 
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px; 
-    font-size: 13px;
-    font-family: "Poppins", sans-serif;
-    font-weight: 700;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    color: #FFFFFF;
-    width: max-content; 
-    opacity: 0;
-    transition: opacity 0.4s ease, transform 0.4s ease;
-}
-
-.fr-explore svg {
-    font-size: 16px;
-    margin-top: 1px; 
 }
 
 .fr-card:hover {
@@ -150,16 +123,11 @@
 .fr-card:hover .fr-card-icon,
 .fr-card:hover h3,
 .fr-card:hover p {
-    transform: translateY(-12px);
+    transform: translateY(-8px); 
 }
 
 .fr-card:hover p {
     color: #FFFFFF; 
-}
-
-.fr-card:hover .fr-explore {
-    opacity: 1;
-    transform: translate(-50%, 0); 
 }
 
 .fr-card::after {
@@ -191,13 +159,13 @@
 
 @media (max-width: 600px) {
     .fr-section {
-        padding: 40px 0;
+        padding: 30px 0;
     }
     .fr-heading {
-        margin-bottom: 30px;
+        margin-bottom: 25px;
     }
     .fr-card {
         max-width: 100%; 
-        height: 320px;
+        height: 260px; 
     }
 }

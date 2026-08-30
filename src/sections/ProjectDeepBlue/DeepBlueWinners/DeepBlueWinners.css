@@ -1,5 +1,5 @@
 .pdb-winners-section {
-    padding: 80px 20px;
+    padding: 80px 0px;
     background-color: #FFFFFF;
     position: relative;
     z-index: 10;
@@ -11,7 +11,7 @@
     font-weight: 700;
     color: #000000;
     text-align: center;
-    margin: 0 0 40px 0;
+    margin: -40px 0 40px 0;
     text-transform: uppercase;
 }
 

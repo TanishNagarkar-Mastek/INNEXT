@@ -5,15 +5,16 @@ import enterpriseAiBg from "../../../assets/images/ventures/enterprise-ai-bg.png
 import enterpriseAiVideo from "../../../assets/videos/ventures/enterprise-ai-bg.mp4";
 import industry4Bg from "../../../assets/images/ventures/industry-4-bg.png";
 import industry4Video from "../../../assets/videos/ventures/industry-4-bg(2).mp4";
-import cybersecurityBg from "../../../assets/images/ventures/cybersecurity-bg.png";
-import cloudDataBg from "../../../assets/images/ventures/cloud-data-bg.png";
-import deepTechBg from "../../../assets/images/ventures/deep-tech-bg.png";
+import cybersecurityBg from "../../../assets/videos/ventures/cybersecurity-bg.mp4";
+import cloudDataBg from "../../../assets/videos/ventures/cloud-data-bg.mp4";
+import deepTechBg from "../../../assets/videos/ventures/deep-tech-bg.mp4";
 import './InvestmentFocus.css';
 
 const focusData = [
   {
     title: "Enterprise AI",
-    description: "Intelligent systems that automate, augment, and accelerate enterprise outcomes.",
+    question: "Are you building intelligence that transforms how enterprises operate?",
+    description:"We’re interested in AI-native solutions that automate decisions, augment work and unlock measurable business value.",
     bgImage: enterpriseAiBg,
     bgVideo: enterpriseAiVideo,
     bgPosition: "center",
@@ -21,7 +22,8 @@ const focusData = [
   },
   {
     title: "Industry 4.0",
-    description: "Smart factories, connected operations and automation at scale.",
+    question:"Do you have a breakthrough solution for the connected industrial world?",
+    description: "From smart factories and industrial IoT to edge intelligence and automation, we’re looking for ideas redefining how industries operate.",
     bgImage: industry4Bg,
     bgVideo: industry4Video,
     bgPosition: "center",
@@ -29,22 +31,25 @@ const focusData = [
   },
   {
     title: "Cybersecurity",
-    description: "Next-gen security for a digital-first and AI-powered world.",
-    bgImage: cybersecurityBg,
+    question:"Are you solving the next generation of digital risk?",
+    description: "We seek security innovations that help enterprises anticipate threats, protect critical assets and build digital resilience.",
+    bgVideo: cybersecurityBg,
     bgPosition: "center",
     bgScale: 1
   },
   {
     title: "Cloud & Data Infra",
-    description: "Scalable infrastructure and data platforms powering modern enterprises.",
-    bgImage: cloudDataBg,
+    question:"Are you creating the foundation for smarter, more agile enterprises?",
+    description: "We’re exploring scalable cloud, data and infrastructure solutions that turn enterprise information into intelligence and action.",
+    bgVideo: cloudDataBg,
     bgPosition: "center",
     bgScale: 1
   },
   {
-    title: "Deep Tech & Frontier",
-    description: "Emerging technologies driving exponential possibilities.",
-    bgImage: deepTechBg,
+    title: "The Next Big Idea",
+    question:"Building something else entirely..",
+    description: "If your idea challenges convention, creates a new market or has the potential to disrupt an industry, we want to hear about it.",
+    bgVideo: deepTechBg,
     bgPosition: "center",
     bgScale: 1
   }
@@ -54,9 +59,11 @@ const Card = ({ item, index, total, progress }) => {
   const isLast = index === total - 1;
   const step = 1 / (total - 1);
 
-  const startComeIn = (index - 1) * step;
+  const startComeIn = Math.max(0, (index - 1) * step);
+  const flyPeakStart = Math.max(0, index * step - (step * 0.15)); 
   const startFly = index * step;
-  const endFly = (index + 1) * step;
+  const flyPeakEnd = Math.min(1, index * step + (step * 0.15)); 
+  const endFly = Math.min(1, (index + 1) * step);
 
   const inputPoints = [];
   const xPoints = [];
@@ -71,18 +78,38 @@ const Card = ({ item, index, total, progress }) => {
     inputPoints.push(startComeIn);
     xPoints.push("0vw");
     yPoints.push("70px");
-    scalePoints.push(0.82);
-    opacityPoints.push(0.25);
+    scalePoints.push(0.85);
+    opacityPoints.push(0); 
     rotatePoints.push(0);
     rotateXPoints.push(12);
-    blurPoints.push(6);
+    blurPoints.push(8);
   }
 
-  inputPoints.push(startFly);
+  inputPoints.push(flyPeakStart);
   xPoints.push("0vw");
   yPoints.push("0px");
   scalePoints.push(1);
-  opacityPoints.push(1);
+  opacityPoints.push(1); 
+  rotatePoints.push(0);
+  rotateXPoints.push(0);
+  blurPoints.push(0);
+
+  if (flyPeakStart !== startFly && flyPeakEnd !== startFly) {
+      inputPoints.push(startFly);
+      xPoints.push("0vw");
+      yPoints.push("0px");
+      scalePoints.push(1);
+      opacityPoints.push(1);
+      rotatePoints.push(0);
+      rotateXPoints.push(0);
+      blurPoints.push(0);
+  }
+
+  inputPoints.push(flyPeakEnd);
+  xPoints.push("0vw");
+  yPoints.push("0px");
+  scalePoints.push(1);
+  opacityPoints.push(1); 
   rotatePoints.push(0);
   rotateXPoints.push(0);
   blurPoints.push(0);
@@ -92,19 +119,36 @@ const Card = ({ item, index, total, progress }) => {
     xPoints.push("-65vw");
     yPoints.push("-65vh");
     scalePoints.push(0.75);
-    opacityPoints.push(0);
+    opacityPoints.push(0); 
     rotatePoints.push(-18);
     rotateXPoints.push(-10);
     blurPoints.push(8);
   }
 
-  const x = useTransform(progress, inputPoints, xPoints);
-  const y = useTransform(progress, inputPoints, yPoints);
-  const scale = useTransform(progress, inputPoints, scalePoints);
-  const opacity = useTransform(progress, inputPoints, opacityPoints);
-  const rotate = useTransform(progress, inputPoints, rotatePoints);
-  const rotateX = useTransform(progress, inputPoints, rotateXPoints);
-  const blurValue = useTransform(progress, inputPoints, blurPoints);
+  const uniqueInputPoints = [];
+  const indicesToKeep = [];
+  inputPoints.forEach((val, i) => {
+      if (i === 0 || val > uniqueInputPoints[uniqueInputPoints.length - 1]) {
+          uniqueInputPoints.push(val);
+          indicesToKeep.push(i);
+      }
+  });
+
+  const finalXPoints = indicesToKeep.map(i => xPoints[i]);
+  const finalYPoints = indicesToKeep.map(i => yPoints[i]);
+  const finalScalePoints = indicesToKeep.map(i => scalePoints[i]);
+  const finalOpacityPoints = indicesToKeep.map(i => opacityPoints[i]);
+  const finalRotatePoints = indicesToKeep.map(i => rotatePoints[i]);
+  const finalRotateXPoints = indicesToKeep.map(i => rotateXPoints[i]);
+  const finalBlurPoints = indicesToKeep.map(i => blurPoints[i]);
+
+  const x = useTransform(progress, uniqueInputPoints, finalXPoints);
+  const y = useTransform(progress, uniqueInputPoints, finalYPoints);
+  const scale = useTransform(progress, uniqueInputPoints, finalScalePoints);
+  const opacity = useTransform(progress, uniqueInputPoints, finalOpacityPoints);
+  const rotate = useTransform(progress, uniqueInputPoints, finalRotatePoints);
+  const rotateX = useTransform(progress, uniqueInputPoints, finalRotateXPoints);
+  const blurValue = useTransform(progress, uniqueInputPoints, finalBlurPoints);
   const filter = useMotionTemplate`blur(${blurValue}px)`;
 
   return (
@@ -142,6 +186,7 @@ const Card = ({ item, index, total, progress }) => {
 
         <h3 className="if-item-title">{item.title}</h3>
         <div className="if-item-divider"></div>
+        <p className="if-item-question">{item.question}</p>
         <p className="if-item-desc">{item.description}</p>
       </div>
     </motion.div>
@@ -158,9 +203,9 @@ const InvestmentFocus = () => {
   });
 
   const smoothProgress = useSpring(scrollYProgress, {
-    stiffness: 120,
-    damping: 24,
-    mass: 0.6
+    stiffness: 180, 
+    damping: 30,    
+    mass: 0.8
   });
 
   useMotionValueEvent(smoothProgress, "change", (latest) => {
@@ -184,13 +229,11 @@ const InvestmentFocus = () => {
     <section 
       className="if-section" 
       ref={containerRef} 
-      style={{ height: `${focusData.length * 100}vh` }}
+      style={{ height: `${focusData.length * 100}vh` }} 
     >
       <div className="if-sticky-wrapper">
         <div className="if-container">
           
-          
-
           <ScrollReveal delay={0.2} y={40} duration={0.8}>
             <div className="if-deck-container">
               {focusData.map((item, index) => (

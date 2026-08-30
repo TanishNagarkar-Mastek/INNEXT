@@ -1,0 +1,372 @@
+.cta-section {
+    padding: 50px 0;
+    background: #fff;
+    width: 100%;
+}
+
+.cta-section .container {
+    max-width: 1320px;
+    width: 92%;
+    margin: 0 auto;
+}
+
+.cta-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 32px 48px;
+    border-radius: 8px;
+    background-color: #6418B3;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.cta-content h2 {
+    color: #ffffff;
+    margin-bottom: 8px;
+    font: normal normal bold 32px/48px "Titillium Web", sans-serif !important;
+    text-align: left;
+}
+
+.cta-content p {
+    color: #ffffff;
+    margin: 0;
+    font: normal normal normal 22px/34px "Titillium Web", sans-serif !important;
+    text-align: left;
+}
+
+.cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 52px; 
+    padding: 0 28px; 
+    background: #ffffff;
+    border-radius: 6px;
+    border: none;
+    color: #9944DE;
+    font: normal normal bold 18px/28px "Titillium Web", sans-serif !important;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.cta-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.cta-btn span {
+    transition: transform 0.3s ease;
+}
+
+.cta-btn svg {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.cta-btn:hover span {
+    transform: translateX(-3px);
+}
+
+.cta-btn:hover svg {
+    transform: translateX(4px);
+}
+
+/* --- MODAL OVERLAY & CONTENT STYLING --- */
+
+.vh-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    z-index: 999999; 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+    animation: fadeInModal 0.3s ease forwards;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+@keyframes fadeInModal {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.vh-modal-content {
+    background: #FFFFFF;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    border-radius: 16px;
+    padding: 30px;
+    font-family: "Inter", sans-serif;
+    position: relative;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    animation: slideUpModal 0.4s ease forwards;
+    margin: auto;
+    box-sizing: border-box; 
+}
+
+@keyframes slideUpModal {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.vh-modal-overlay::-webkit-scrollbar {
+    width: 8px;
+}
+.vh-modal-overlay::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1); 
+}
+.vh-modal-overlay::-webkit-scrollbar-thumb {
+    background: #D1D5DB; 
+    border-radius: 10px;
+}
+
+.vh-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px; 
+}
+
+.vh-modal-header-left {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.vh-modal-icon-wrapper {
+    width: 48px;
+    height: 48px;
+    background-color: #F3E8FF;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.vh-modal-main-icon {
+    font-size: 24px;
+    color: #6D28D9;
+}
+
+.vh-modal-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #111827;
+    margin: 0 0 6px 0;
+}
+
+.vh-modal-subtitle {
+    font-size: 14px;
+    color: #6B7280;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.vh-modal-close {
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    color: #9CA3AF;
+    cursor: pointer;
+    transition: color 0.2s;
+    padding: 0;
+}
+
+.vh-modal-close:hover {
+    color: #111827;
+}
+
+.vh-modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px; 
+}
+
+.vh-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.vh-form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.vh-req {
+    color: #EF4444;
+}
+
+.vh-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    padding: 10px 14px; 
+    background: #FFFFFF;
+    transition: all 0.2s;
+}
+
+.vh-input-wrapper:focus-within {
+    border-color: #6D28D9;
+    box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.1);
+}
+
+.vh-input-icon {
+    color: #6D28D9;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.vh-input-wrapper input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    color: #111827;
+}
+
+.vh-input-wrapper input::placeholder {
+    color: #9CA3AF;
+}
+
+.vh-modal-remark {
+    background-color: #F9FAFB;
+    border: 1px solid #E5E7EB;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 12px; 
+    color: #4B5563;
+    line-height: 1.4;
+    margin-top: 5px;
+}
+
+.vh-modal-remark strong {
+    color: #374151;
+}
+
+.vh-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 16px;
+    margin-top: 5px;
+    padding-top: 16px;
+    border-top: 1px solid #E5E7EB;
+}
+
+.vh-btn-cancel {
+    background: transparent;
+    border: 1px solid #D1D5DB;
+    color: #374151;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.vh-btn-cancel:hover {
+    background: #F3F4F6;
+    color: #111827;
+}
+
+.vh-btn-submit {
+    background: #6D28D9;
+    border: none;
+    color: #FFFFFF;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.vh-btn-submit:hover {
+    background: #5B21B6;
+}
+
+.vh-submit-arrow {
+    font-size: 16px;
+    transition: transform 0.2s;
+}
+
+.vh-btn-submit:hover .vh-submit-arrow {
+    transform: translateX(3px);
+}
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+
+@media(max-width: 1100px) {
+    .cta-card {
+        padding: 30px 40px;
+    }
+    .cta-content h2 {
+        font: normal normal bold 28px/40px "Titillium Web", sans-serif !important;
+    }
+    .cta-content p {
+        font: normal normal normal 18px/28px "Titillium Web", sans-serif !important;
+    }
+}
+
+@media(max-width: 992px) {
+    .cta-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 36px 30px;
+        gap: 24px;
+    }
+}
+
+@media(max-width: 768px) {
+    .cta-section {
+        padding: 40px 0;
+    }
+    .cta-content h2 {
+        font: normal normal bold 26px/36px "Titillium Web", sans-serif !important;
+    }
+    .cta-content p {
+        font: normal normal normal 16px/24px "Titillium Web", sans-serif !important;
+    }
+}
+
+@media(max-width: 576px) {
+    .cta-card {
+        padding: 30px 20px;
+    }
+    .cta-content h2 {
+        font: normal normal bold 22px/30px "Titillium Web", sans-serif !important;
+    }
+    .cta-content p {
+        font: normal normal normal 15px/22px "Titillium Web", sans-serif !important;
+    }
+    .cta-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

@@ -15,7 +15,7 @@ const DeepBlueCTA = () => {
           </div>
           <div className="pdb-cta-action">
             <div className="pdb-cta-button">
-              Apply Now <FiArrowRight className="pdb-cta-btn-icon" />
+              Comming Soon  {/*<FiArrowRight className="pdb-cta-btn-icon" /> */}
             </div>
           </div>
         </div>

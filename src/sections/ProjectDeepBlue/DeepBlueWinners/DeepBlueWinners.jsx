@@ -1,18 +1,26 @@
 import { useState, useEffect } from 'react';
 import './DeepBlueWinners.css';
 
-import win1 from '../../../assets/images/deepblue-winers.jpg'; 
-import win2 from '../../../assets/images/deepblue-winers.jpg'; 
-import win3 from '../../../assets/images/deepblue-winers.jpg'; 
-import win4 from '../../../assets/images/deepblue-winers.jpg'; 
-import win5 from '../../../assets/images/deepblue-winers.jpg';  
+import win1 from '../../../assets/images/Deep-Blue/Deep-Blue-1.png'; 
+import win2 from '../../../assets/images/Deep-Blue/Deep-Blue-2.png'; 
+import win3 from '../../../assets/images/Deep-Blue/Deep-Blue-3.png'; 
+import win4 from '../../../assets/images/Deep-Blue/Deep-Blue-4.png'; 
+import win5 from '../../../assets/images/Deep-Blue/Deep-Blue-5.png';  
+import win6 from '../../../assets/images/Deep-Blue/Deep-Blue-6.png';
+import win7 from '../../../assets/images/Deep-Blue/Deep-Blue-7.png';
+import win8 from '../../../assets/images/Deep-Blue/Deep-Blue-8.png';
+import win9 from '../../../assets/images/Deep-Blue/Deep-Blue-9.jpg';
 
 const winnersData = [
   win1,
   win2,
   win3,
   win4,
-  win5
+  win5,
+  win6,
+  win7,
+  win8,
+  win9
 ];
 
 const DeepBlueWinners = () => {
@@ -52,7 +60,7 @@ const DeepBlueWinners = () => {
   return (
     <section className="pdb-winners-section">
       <div className="container">
-        <h2 className="pdb-winners-heading">Season 11 Winners</h2>
+        <h2 className="pdb-winners-heading">Gallery</h2>
         
         <div 
           className="pdb-carousel-wrap"

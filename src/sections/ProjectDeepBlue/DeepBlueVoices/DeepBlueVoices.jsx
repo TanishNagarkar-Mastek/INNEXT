@@ -1,37 +1,32 @@
-import { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { FiChevronLeft, FiChevronRight } from 'react-icons/fi';
 import './DeepBlueVoices.css';
 
 const voicesData = [
   {
-    quote: "Project Deep Blue is where curiosity meets opportunity and ideas become impact.",
-    name: "Innovation Lead",
-    role: "Mastek",
-    img: "https://i.pravatar.cc/150?img=47"
+    quote: "Building autonomous systems under actual enterprise constraints pushed us beyond typical academic projects. It’s an unmatched crucible for tech talent.",
+    name: "Tanish Nagarkar",
+    role: "Deep Blue Season 10 - 2nd Runner Up"
   },
   {
-    quote: "It challenges you to think differently and collaborate beyond boundaries.",
-    name: "Program Participant",
-    role: "Deep Blue Season 11",
-    img: "https://i.pravatar.cc/150?img=11"
+    quote: "Project Deep Blue gave our engineering ideas a direct path to real-world deployment. The mentorship from Mastek leaders changed how we approach complex problem-solving.",
+    name: "Parth Prabhat Patil",
+    role: "Deep Blue Season 8 Participant"
   },
   {
-    quote: "The energy, the ideas, the passion - Deep Blue is what drives our future.",
-    name: "Business Sponsor",
-    role: "Mastek",
-    img: "https://i.pravatar.cc/150?img=60"
+    quote: "Deep Blue bridges the gap between campus innovation and enterprise requirements. The passion and caliber we see from these student engineers are phenomenal.",
+    name: "Mastek Innovation Lead",
+    role: "Project Deep Blue Mentor"
   },
   {
-    quote: "An incredible platform that turns raw talent into enterprise-ready innovators.",
-    name: "Tech Mentor",
-    role: "Industry Expert",
-    img: "https://i.pravatar.cc/150?img=33"
+    quote: "Working on live problem statements with industry veterans taught us architecture scaling and agile execution that college classrooms rarely cover.",
+    name: "Paras Patil",
+    role: "Deep Blue Season 8 Participant"
   },
   {
-    quote: "Building solutions for real-world problems was the highlight of my college journey.",
-    name: "Winning Team Lead",
-    role: "Deep Blue Season 10",
-    img: "https://i.pravatar.cc/150?img=12"
+    quote: "An incredible ecosystem that spots raw engineering potential early and nurtures it into industry-ready solution architects.",
+    name: "Enterprise Technology Sponsor",
+    role: "Mastek Leadership"
   }
 ];
 
@@ -109,8 +104,8 @@ const DeepBlueVoices = () => {
                       <p className="pdb-voice-text">{item.quote}</p>
                     </div>
 
+                    {/* 🟢 Image removed completely, only author text info remains */}
                     <div className="pdb-voice-author">
-                      <img src={item.img} alt={item.name} className="pdb-author-img" />
                       <div className="pdb-author-info">
                         <h4>{item.name}</h4>
                         <p>{item.role}</p>
