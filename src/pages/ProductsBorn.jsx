@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import Header from "../layout/Header/Header.jsx";
 import ProductsBornHero from "../sections/ProductsBorn/ProductsBornHero/ProductsBornHero.jsx";
 import ProductsBornInInnext from "../sections/ProductsBorn/ProductsBornInInnext/ProductsBornInInnext.jsx";
+import ProductsFilter from "../sections/ProductsBorn/ProductsFilter/ProductsFilter.jsx";
 import PartnerCTA from "../sections/Home/PartnerCTA/PartnerCTA.jsx";
 import Footer from "../layout/Footer/Footer.jsx";
 
@@ -20,6 +21,7 @@ const ProductsBorn = () => {
       <Header />
       <ProductsBornHero />
       <ProductsBornInInnext />
+      <ProductsFilter />
       <PartnerCTA />
       <Footer />
     </>

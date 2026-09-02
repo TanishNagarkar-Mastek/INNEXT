@@ -1,0 +1,471 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Titillium+Web:wght@600;700&display=swap');
+
+.pf-section {
+    padding: 90px 0 110px 0;
+    background-color: #F8FAFC;
+    width: 100%;
+}
+
+.pf-section, .pf-section *, .pf-section *::before, .pf-section *::after {
+    box-sizing: border-box;
+}
+
+.pf-container {
+    max-width: 1320px;
+    width: 92%;
+    margin: 0 auto;
+}
+
+.pf-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.pf-title {
+    font: normal normal bold clamp(26px, 3vw, 34px)/1.2 "Titillium Web", sans-serif;
+    color: #0F172A;
+    margin-bottom: 12px;
+}
+.pf-title-highlight{
+    color: #6D28D9;
+}
+.pf-subtitle {
+    font: normal normal 400 15px/24px "Poppins", sans-serif;
+    color: #475569;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* 🟢 Filter bar explicitly on top */
+.pf-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    background: #FFFFFF;
+    padding: 16px 20px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+    margin-bottom: 24px;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #EEF2F6;
+    position: relative;
+    z-index: 999 !important; 
+}
+
+.pf-search-box {
+    flex: 1;
+    min-width: 260px;
+    display: flex;
+    align-items: center;
+    background: #F1F5F9;
+    border-radius: 10px;
+    padding: 0 16px;
+    height: 48px;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.pf-search-box:focus-within {
+    border-color: #9333EA;
+    background: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.1);
+}
+
+.pf-search-icon {
+    color: #64748B;
+    font-size: 18px;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.pf-search-box input {
+    border: none;
+    background: transparent;
+    width: 100%;
+    height: 100%;
+    outline: none;
+    font: normal normal 500 14px/20px "Poppins", sans-serif;
+    color: #0F172A;
+}
+
+.pf-search-box input::placeholder {
+    color: #94A3B8;
+}
+
+.pf-dropdowns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+/* 🟢 Dropdown parent z-index */
+.pf-custom-dropdown {
+    position: relative;
+    min-width: 200px;
+    z-index: 100;
+}
+
+.pf-dropdown-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 0 16px;
+    height: 48px;
+    font: normal normal 500 14px/20px "Poppins", sans-serif;
+    color: #334155;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.pf-dropdown-trigger:hover {
+    border-color: #CBD5E1;
+}
+
+.pf-dropdown-trigger.active {
+    border-color: #9333EA;
+    box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.1);
+}
+
+.pf-dropdown-icon {
+    color: #64748B;
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+
+.pf-dropdown-icon.open {
+    transform: rotate(180deg);
+    color: #9333EA;
+}
+
+.pf-dropdown-menu-container {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    max-height: 260px;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.15);
+    z-index: 9999;
+    overflow: hidden;
+}
+
+/* 🟢 FIX: Inner Scrollable List */
+.pf-dropdown-list {
+    max-height: 260px;      /* matches the container — this is what actually scrolls */
+    overflow-y: auto;
+    overscroll-behavior: contain;  /* stops the scroll from bleeding into the page */
+    list-style: none;
+    padding: 8px 0;
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.pf-dropdown-list::-webkit-scrollbar {
+    width: 6px;
+}
+.pf-dropdown-list::-webkit-scrollbar-track {
+    background: #F8FAFC;
+    border-radius: 10px;
+    margin: 8px 0;
+}
+.pf-dropdown-list::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 10px;
+}
+.pf-dropdown-list::-webkit-scrollbar-thumb:hover {
+    background: #94A3B8;
+}
+
+.pf-dropdown-item {
+    padding: 10px 16px;
+    font: normal normal 500 13px/20px "Poppins", sans-serif;
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.pf-dropdown-item:hover {
+    background: #F8FAFC;
+    color: #0F172A;
+}
+
+.pf-dropdown-item.selected {
+    background: #F3E8FF;
+    color: #7E22CE;
+    font-weight: 600;
+}
+
+.pf-check-icon {
+    color: #7E22CE;
+    font-size: 16px;
+}
+
+.pf-clear-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 48px;
+    padding: 0 16px;
+    background: transparent;
+    border: none;
+    color: #EF4444;
+    font: normal normal 600 14px/20px "Poppins", sans-serif;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+.pf-clear-btn:hover {
+    color: #DC2626;
+    background: #FEF2F2;
+}
+
+/* --- Results Data Grid --- */
+.pf-results-wrapper {
+    width: 100%;
+}
+
+.pf-results-meta {
+    margin-bottom: 12px;
+    padding: 0 4px;
+}
+
+.pf-results-count {
+    font: normal normal 400 14px/20px "Poppins", sans-serif;
+    color: #64748B;
+}
+
+.pf-results-count strong {
+    color: #0F172A;
+    font-weight: 600;
+}
+
+.pf-data-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pf-grid-header {
+    display: grid;
+    grid-template-columns: 2.2fr 1.6fr 1.6fr 3.2fr 130px;
+    padding: 0 28px;
+    margin-bottom: 6px;
+    align-items: center;
+}
+
+.pf-header-cell {
+    font: normal normal 600 13px/18px "Poppins", sans-serif;
+    color: #64748B;
+    letter-spacing: 0.8px;
+}
+
+.pf-header-action {
+    text-align: center;
+}
+
+.pf-grid-row {
+    display: grid;
+    grid-template-columns: 2.2fr 1.6fr 1.6fr 3.2fr 130px;
+    align-items: center;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 22px 28px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.02);
+    transition: all 0.25s ease;
+}
+
+.pf-grid-row:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(15, 23, 42, 0.06);
+    border-color: #CBD5E1;
+}
+
+.pf-cell {
+    padding-right: 18px;
+}
+
+.pf-cell-name h4 {
+    font: normal normal bold 16px/22px "Titillium Web", sans-serif;
+    color: #0F172A;
+    margin: 0 0 3px 0;
+}
+
+.pf-cell-name span {
+    font: normal normal 400 13px/18px "Poppins", sans-serif;
+    color: #64748B;
+    display: block;
+}
+
+.pf-badges-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.pf-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font: normal normal 500 12px/16px "Poppins", sans-serif;
+    white-space: nowrap;
+}
+
+.pf-badge-industry {
+    background: #F1F5F9;
+    color: #334155;
+    border: 1px solid #E2E8F0;
+}
+
+.pf-badge-function {
+    background: #F3E8FF;
+    color: #7E22CE;
+    border: 1px solid #E9D5FF;
+}
+
+.pf-cell-desc p {
+    font: normal normal 400 13.5px/21px "Poppins", sans-serif;
+    color: #475569;
+    margin: 0;
+}
+
+.pf-cell-action {
+    padding-right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pf-explore-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #9333EA;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    border-radius: 9px;
+    font: normal normal 600 13.5px/18px "Poppins", sans-serif;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(147, 51, 234, 0.25);
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    width: 100%;
+}
+
+.pf-explore-btn:hover {
+    background: #7E22CE;
+    box-shadow: 0 6px 16px rgba(126, 34, 206, 0.35);
+}
+
+.pf-arrow-icon {
+    transition: transform 0.2s ease;
+    font-size: 15px;
+}
+
+.pf-explore-btn:hover .pf-arrow-icon {
+    transform: translateX(4px);
+}
+
+.pf-no-results {
+    text-align: center;
+    padding: 80px 20px;
+    background: #FFFFFF;
+    border-radius: 14px;
+    border: 1px dashed #CBD5E1;
+}
+
+.pf-no-results-icon {
+    font-size: 44px;
+    color: #94A3B8;
+    margin-bottom: 14px;
+}
+
+.pf-no-results h3 {
+    font: normal normal bold 20px/26px "Titillium Web", sans-serif;
+    color: #0F172A;
+    margin: 0 0 8px 0;
+}
+
+.pf-no-results p {
+    font: normal normal 400 14px/22px "Poppins", sans-serif;
+    color: #64748B;
+    margin: 0 0 20px 0;
+}
+
+.pf-reset-btn {
+    background: #0F172A;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 9px;
+    font: normal normal 600 14px/20px "Poppins", sans-serif;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.pf-reset-btn:hover {
+    background: #1E293B;
+}
+
+@media (max-width: 1100px) {
+    .pf-grid-header {
+        grid-template-columns: 2fr 1.5fr 1.5fr 2.5fr 120px;
+        padding: 0 20px;
+    }
+    .pf-grid-row {
+        grid-template-columns: 2fr 1.5fr 1.5fr 2.5fr 120px;
+        padding: 18px 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .pf-filter-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .pf-dropdowns {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .pf-custom-dropdown {
+        width: 100%;
+    }
+    .pf-grid-header {
+        display: none;
+    }
+    .pf-grid-row {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 20px;
+    }
+    .pf-cell {
+        padding-right: 0;
+        width: 100%;
+    }
+    .pf-cell-action {
+        width: 100%;
+        margin-top: 4px;
+    }
+    .pf-explore-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 520px) {
+    .pf-dropdowns {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,6 +1,5 @@
 import React, { useRef, useState } from 'react';
 import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
-import { FiArrowRight } from 'react-icons/fi';
 import './ProductsBornInInnext.css';
 
 import aiSdlcNewBg from '../../../assets/images/Products-Pg/aiSdlcNewBg-3.png'; 
@@ -16,12 +15,12 @@ const SECTIONS = [
     bg: aiSdlcNewBg,
     accent: "purple",
     offerings: [
-      { name: 'Resolution.AI', sub: 'Managed Services' },
-      { name: 'Response.AI', sub: 'Managed Services' },
-      { name: 'Lighthouse.AI', sub: 'Delivery / Value Intelligence' },
-      { name: 'QualityOne.AI', sub: 'Quality Engineering' },
-      { name: 'Agent Framework', sub: 'Platform / Agent Framework' },
-      { name: 'Delivery Hub', sub: 'Delivery / Agent Framework' }
+      { name: 'Resolution.AI', sub: 'Accelerate Incident Resolution', link: '#' },
+      { name: 'Response.AI', sub: 'Automate First Response', link: '#' },
+      { name: 'Lighthouse.AI', sub: 'AI Value Across the SDLC', link: '#' },
+      { name: 'QualityOne.AI', sub: 'Test Automation Efficiency', link: '#' },
+      { name: 'Agent Framework', sub: 'Low-Code AI Agent Platform', link: '#' },
+      { name: 'Delivery Hub', sub: 'AI-Powered Delivery Knowledge Hub', link: '#' }
     ]
   },
   {
@@ -32,16 +31,16 @@ const SECTIONS = [
     bg: bgSaas,
     accent: "blue",
     offerings: [
-      { name: 'Enterprise Workforce Scheduler (EWS)', sub: 'Healthcare, Manpower' },
-      { name: 'AmbiListen.ai', sub: 'Healthcare / Clinical' },
-      { name: 'PartsIQ.ai', sub: 'Supply Chain / Parts' },
-      { name: 'Lightbeam', sub: 'Data Cloud' },
-      { name: 'Contact Center as a Service', sub: 'Healthcare / CX' },
-      { name: 'CRM', sub: 'Sales / CRM' },
-      { name: 'Intelligent Account Payables (IAP / IDP)', sub: 'Finance / AP' },
-      { name: 'Rise – PMS', sub: 'HR / Performance' },
-      { name: 'Talent Genius', sub: 'HR / Recruitment' },
-      { name: 'SQLNext.AI', sub: '' }
+      { name: 'EWS', sub: 'Enterprise Workforce Scheduler', link: 'https://www.mastek.com/products/platforms-and-innovation/enterprise-workforce-scheduler/' },
+      { name: 'AmbiListen.ai', sub: 'Automate Clinical Documentation', link: '#' },
+      { name: 'PartsIQ.ai', sub: 'Intelligent Parts Sourcing', link: '#' },
+      { name: 'Lightbeam', sub: 'Optimize Data Cloud Costs', link: 'https://web.lightbeamdatacloud.com/' }, 
+      { name: 'Contact Center', sub: 'AI-Powered Contact Center', link: '#' },
+      { name: 'CRM', sub: 'AI-Powered Sales Platform', link: '#' },
+      { name: 'IAP', sub: 'Intelligent Account Payables', link: '#' },
+      { name: 'Rise', sub: 'Smart Performance Management', link: '#' },
+      { name: 'Talent Genius', sub: 'AI-Powered Recruitment', link: '#' },
+      { name: 'SQLNext.AI', sub: 'AI Powered SQL Queries', link: 'https://sqlnextai.com/' }
     ]
   },
   {
@@ -52,8 +51,8 @@ const SECTIONS = [
     bg: bgConnected,
     accent: "lavender",
     offerings: [
-      { name: 'PlantPulse', sub: 'Cement & Mining' },
-      { name: 'Warehouse Management 360 (WH360)', sub: 'Supply Chain' }
+      { name: 'PlantPulse', sub: 'Connected Plant Operations', link: '#' },
+      { name: 'WH360', sub: 'Mobile-First Warehouse Management', link: 'https://www.mastek.com/products/platforms-and-innovation/warehouse360/' }
     ]
   }
 ];
@@ -89,6 +88,9 @@ const tileVariants = {
     }
   }
 };
+
+// motion.a is needed for the anchor tags to be animatable by Framer Motion
+const MotionAnchor = motion.a;
 
 const SectionItem = ({ data }) => {
   const sectionRef = useRef(null);
@@ -175,7 +177,6 @@ const SectionItem = ({ data }) => {
               ))}
             </h2>
             <p className="pb-new-card-desc">{data.desc}</p>
-           
           </div>
 
           <div className="pb-new-card-right">
@@ -186,15 +187,18 @@ const SectionItem = ({ data }) => {
               animate={isHovered ? "visible" : "hidden"}
             >
               {data.offerings.map((item, index) => (
-                <motion.div 
-                  className={`pb-offering-tile tile-${data.accent}`} 
-                  key={index}
-                  variants={tileVariants}
-                  whileHover={{ scale: 1.05, y: -3, boxShadow: "0 10px 25px rgba(0,0,0,0.4)" }}
-                >
+                // Changed from motion.div to MotionAnchor and added href logic
+                <MotionAnchor 
+                    href={item.link !== '#' ? item.link : undefined}
+                    
+                    className={`pb-offering-tile tile-${data.accent}`} 
+                    key={index}
+                    variants={tileVariants}
+                    whileHover={{ scale: 1.05, y: -3, boxShadow: "0 10px 25px rgba(0,0,0,0.4)" }}
+                  >
                   <h4 className="pb-tile-name">{item.name}</h4>
                   <p className="pb-tile-sub">{item.sub}</p>
-                </motion.div>
+                </MotionAnchor>
               ))}
             </motion.div>
           </div>

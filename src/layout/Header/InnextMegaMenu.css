@@ -43,7 +43,6 @@
   width: 140px;
   height: auto;
   margin-bottom: 14px;
-
 }
 
 .mega-brand-sub {
@@ -219,11 +218,13 @@
   background: linear-gradient(135deg, #448FFF, #2874E6);
 }
 
-.mega-mid-icon {
-  width: 17px;
-  height: 17px;
-  object-fit: contain;
-  filter: brightness(0) invert(1);
+/* 🟢 FIX: Added custom styles for React Icons */
+.mega-mid-react-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 17px;
 }
 
 .mega-mid-text {

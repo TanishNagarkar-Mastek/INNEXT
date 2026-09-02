@@ -210,14 +210,13 @@
     cursor: pointer;
 }
 
-/* 🟢 UPDATED: Shifted to right and blended left edge */
 .pb-new-card-bg {
     position: absolute;
     top: -15%;
     bottom: -15%;
-    left: 31%; /* Pushed right so visual doesn't overlap text */
+    left: 31%; 
     right: 0;
-    width: 75%; /* Scales visual down slightly */
+    width: 75%; 
     height: 130%;
     background-size: cover;
     background-position: right center;
@@ -276,16 +275,17 @@
     z-index: 3;
 }
 
+/* 🟢 Flexbox hata ke Grid layout lagaya hai */
+/* 🟢 Flexbox hata ke Grid layout lagaya hai */
 .pb-right-hover-overlay {
     position: absolute;
     inset: 0;
     background: linear-gradient(90deg, transparent 0%, rgba(12,2,28,0.6) 30%, rgba(12,2,28,0.9) 100%);
-    display: flex;
-    flex-wrap: wrap;
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr); /* 🟢 Ye strict 2 columns banayega */
+    gap: 12px; /* Gap thoda optimize kiya lamba text fit karne ke liye */
     align-content: center;
-    justify-content: center;
-    gap: 15px;
-    padding: 40px;
+    padding: 30px 40px;
     opacity: 0;
     transition: opacity 0.8s ease; 
     pointer-events: none;
@@ -297,16 +297,22 @@
     pointer-events: auto;
 }
 
+/* 🟢 Box ki styling takki text center aur height barabar rahe */
 .pb-offering-tile {
     background: rgba(255, 255, 255, 0.08);
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-top: 1px solid rgba(255, 255, 255, 0.3);
     border-radius: 12px;
-    padding: 15px 20px;
-    min-width: 140px;
+    padding: 12px 15px; 
     text-align: center;
     cursor: pointer;
     backdrop-filter: blur(8px);
+    text-decoration: none; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%; /* Sab boxes ek column me same height ke rahenge */
 }
 
 .pb-tile-name {

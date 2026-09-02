@@ -13,31 +13,31 @@ const stories = [
     title: "Warehouse 360",
     desc: "Transform warehouse operations with WH360. Digitize and automate every stage of warehouse, inventory, and shop-floor management with a mobile-first solution built for Oracle SCM Cloud. Gain real-time inventory visibility, accelerate barcode-driven execution, and drive higher accuracy, productivity, and operational efficiency.",
     image: productsImg, 
-    link: "/warehouse360",
+    link: "https://www.mastek.com/products/platforms-and-innovation/warehouse360/",
   },
   {
     title: "Enterprise Workforce Scheduler",
     desc: "Build a smarter, more agile workforce with Enterprise Workforce Scheduler. Optimize employee scheduling, automate workforce planning, and simplify time, attendance, payroll, and compliance. Improve productivity, reduce operational risk, and deliver a seamless employee experience while ensuring the right people are in the right place at the right time.",
     image: workforceImg,
-    link: "/enterprise-workforce-scheduler",
+    link: "https://www.mastek.com/products/platforms-and-innovation/enterprise-workforce-scheduler/",
   },
   {
     title: "SQLnext.AI",
     desc: "Turn business questions into SQL in seconds with SQLnext.AI. Generate, validate, optimize, and debug Oracle Fusion SQL using natural language—empowering business users, analysts, and developers to accelerate reporting, eliminate manual effort, and unlock faster insights.",
     image: sqlnextImg,
-    link: "/sqlnext-ai",
+    link: "https://sqlnextai.com/",
   },
   {
     title: "Lightbeam",
     desc: "Take control of your cloud data costs with Lightbeam. Gain real-time visibility into Snowflake and Databricks workloads, optimize performance with AI-driven recommendations, and proactively reduce cloud spend—maximizing efficiency, resource utilization, and business value.",
     image: lightbeamImg,
-    link: "/lightbeam",
+    link: "https://web.lightbeamdatacloud.com/",
   },
   {
     title: "iLeaseFinPro",
     desc: "Create exceptional leasing experiences with iLeaseFinPro. Digitize and automate the entire vehicle and asset financing lifecycle with an AI-enabled leasing platform that streamlines loan origination, accelerates approvals, personalizes customer journeys, and empowers lenders, OEMs, and dealerships to drive higher conversions and operational efficiency.",
     image: ileasefinproImg,
-    link: "/ileasefinpro",
+    link: "#",
   }
 ];
 

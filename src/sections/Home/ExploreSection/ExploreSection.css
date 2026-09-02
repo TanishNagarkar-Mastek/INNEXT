@@ -85,12 +85,19 @@
     display: flex;
     align-items: center;
     height: 82px; 
+    
+    /* 🟢 YAHAN FIX LAGAYA HAI TAAKI ROW KABHI SHRINK NA HO */
+    min-height: 82px;
+    flex-shrink: 0;
+    
     padding: 0 24px;
     gap: 20px;
     border-radius: 12px;
     background: transparent;
     transition: background 0.3s ease, transform 0.3s ease;
     cursor: pointer;
+    text-decoration: none; 
+    color: inherit;        
 }
 
 .explore-row.active, 
@@ -139,6 +146,9 @@
     color: #64748B;
     font: normal normal 500 14px/21px "Poppins", sans-serif !important;
     text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .explore-arrow {
