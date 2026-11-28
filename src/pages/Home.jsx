@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import Header from "../layout/Header/Header";
 import Hero from "../sections/Home/Hero/Hero";
 import AskBar from "../sections/Home/AskBar/AskBar";
@@ -11,6 +12,14 @@ import Footer from "../layout/Footer/Footer";
 
 
 function Home() {
+   useEffect(()=>{
+          window.scrollTo(0,0)
+           if (window.lenis) {
+              window.lenis.scrollTo(0, {
+                  immediate: true,
+        });
+      }
+      },[]);
   return (
     <>
       <Header />

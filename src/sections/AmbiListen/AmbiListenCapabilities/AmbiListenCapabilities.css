@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Poppins:wght@400;500;600;700&family=Titillium+Web:wght@600;700;900&display=swap');
+
+.al-cap-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 80px 0px;
+}
+
+.al-cap-container {
+  max-width: 1220px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.al-cap-header {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 60px;
+}
+
+.al-cap-header-left {
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.al-cap-kicker {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #128B93;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.al-cap-title {
+  font-family: 'Titillium Web', sans-serif;
+  font-weight: 700;
+  font-size: clamp(32px, 4vw, 42px);
+  color: #0F1D6A;
+  margin: 0 0 12px 0;
+  line-height: 1.2;
+}
+
+.al-cap-subtitle {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #4A5568;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.al-cap-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.al-cap-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 20px;
+  border-right: 1px solid #E2E8F0;
+  cursor: default;
+  transition: all 0.3s ease;
+}
+
+.al-cap-card:first-child {
+  padding-left: 0;
+}
+
+.al-cap-card:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.al-cap-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #E8F4FA;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0052CC;
+  font-size: 22px;
+  margin-bottom: 24px;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.al-cap-card-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #0F1D6A;
+  margin: 0 0 12px 0;
+  line-height: 1.4;
+  transition: color 0.3s ease;
+}
+
+.al-cap-card-desc {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  color: #64748B;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.al-cap-card:hover .al-cap-icon-wrapper {
+  transform: translateY(-6px) scale(1.08);
+  background-color: #DCEEF9;
+  box-shadow: 0 8px 16px rgba(0, 82, 204, 0.15);
+  color: #003380;
+}
+
+.al-cap-card:hover .al-cap-card-title {
+  color: #0052CC;
+}
+
+@media (max-width: 1200px) {
+  .al-cap-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 0;
+  }
+  .al-cap-card:nth-child(3) {
+    border-right: none;
+    padding-right: 0;
+  }
+  .al-cap-card:nth-child(4) {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .al-cap-section {
+    padding: 60px 0;
+  }
+  .al-cap-header {
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .al-cap-grid {
+    grid-template-columns: 1fr;
+    gap: 40px 0;
+  }
+  .al-cap-card {
+    border-right: none;
+    padding: 0;
+    align-items: center;
+    text-align: center;
+    border-bottom: 1px solid #E2E8F0;
+    padding-bottom: 30px;
+  }
+  .al-cap-card:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}

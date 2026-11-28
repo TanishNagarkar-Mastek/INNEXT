@@ -8,6 +8,7 @@ import ProjectDeepBlue from './pages/ProjectDeepBlue';
 import PartnerInnext from './pages/PartnerInnext';
 import IpGovernance from './pages/IpGovernance';
 import Ventures from './pages/Ventures';
+import Ambilisten from './pages/Ambilisten';
 
 function App() {
   useEffect(() => {
@@ -42,6 +43,7 @@ function App() {
         <Route path="/partner-with-innext" element={<PartnerInnext />} />
         <Route path="/ip-governance" element={<IpGovernance />} />
         <Route path="/ventures" element={<Ventures />} />
+        <Route path="/Ambilisten" element={<Ambilisten />} />
        
       </Routes>
     </Router>

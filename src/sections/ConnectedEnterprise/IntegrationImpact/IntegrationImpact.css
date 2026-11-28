@@ -1,155 +1,172 @@
 .ii-section {
-    width: 100%;
-    padding: 30px 0 60px;
-    background: transparent !important;
+  width: 100%;
+  padding: 30px 0 60px;
+  background: transparent !important;
 }
 
 .ii-container {
-    max-width: 1250px;
-    width: 92%;
-    margin: 0 auto;
-    display: flex;
-    align-items: flex-end; 
-    justify-content: space-between;
-    gap: 4%;
+  max-width: 1250px;
+  width: 92%;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-end; 
+  justify-content: space-between;
+  gap: 4%;
 }
 
 .ii-left-content { 
-    width: 48%; 
-    display: flex; 
-    flex-direction: column; 
+  width: 48%; 
+  display: flex; 
+  flex-direction: column; 
 }
 
 .ii-heading {
-    font: normal normal bold 36px/44px 'Titillium Web', sans-serif;
-    color: #020202;
-    text-transform: uppercase;
-    margin: 0 0 12px 0;
+  font: normal normal bold 36px/44px 'Titillium Web', sans-serif;
+  color: #020202;
+  text-transform: uppercase;
+  margin: 0 0 12px 0;
 }
 
 .ii-animated-line {
-    width: 100px; 
-    height: 6px;
-    background: linear-gradient(90deg, #6111A2, #9944DE, #448FFF, #6111A2);
-    background-size: 300% 100%;
-    border-radius: 4px; 
-    margin-bottom: 20px;
-    animation: gradientMove 4s ease infinite;
+  width: 100px; 
+  height: 6px;
+  background: linear-gradient(90deg, #6111A2, #9944DE, #448FFF, #6111A2);
+  background-size: 300% 100%;
+  border-radius: 4px; 
+  margin-bottom: 20px;
+  animation: gradientMove 4s ease infinite;
 }
 
 @keyframes gradientMove {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
 
 .ii-list-wrap {
-    width: 100%;
-    height: 400px; 
-    overflow: hidden; 
-    position: relative;
-    background: #FFFFFF;
-    border: 1px solid rgba(172, 172, 172, 0.4);
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+  width: 100%;
+  height: 400px; 
+  overflow: hidden; 
+  position: relative;
+  background: #FFFFFF;
+  border: 1px solid rgba(172, 172, 172, 0.4);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
 }
 
 .ii-list-box {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
 }
 
 .ii-list-item {
-    display: flex;
-    align-items: center;
-    height: 100px;
-    padding: 0 24px; 
-    border-bottom: 1px solid rgba(229, 229, 229, 0.5);
-    transition: all 0.4s ease;
-    background: transparent;
-    border-left: 6px solid transparent;
-    box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  height: 100px;
+  min-height: 100px;
+  flex-shrink: 0;
+  padding: 0 24px; 
+  border-bottom: 1px solid rgba(229, 229, 229, 0.5);
+  transition: all 0.4s ease;
+  background: transparent;
+  border-left: 6px solid transparent;
+  box-sizing: border-box;
 }
 
 .ii-list-item.active {
-    background: #F9F5FE;
-    border-left: 6px solid #6111A2;
+  background: #F9F5FE;
+  border-left: 6px solid #6111A2;
 }
 
 .ii-icon-container {
-    width: 26px; 
-    height: 26px; 
-    flex-shrink: 0;
-    margin-right: 18px; 
-    color: #555;
-    transition: all 0.4s ease;
+  width: 26px; 
+  height: 26px; 
+  flex-shrink: 0;
+  margin-right: 18px; 
+  color: #555;
+  transition: all 0.4s ease;
 }
 
 .ii-list-item.active .ii-icon-container { 
-    color: #6111A2; 
-    transform: scale(1.15);
+  color: #6111A2; 
+  transform: scale(1.15);
 }
 
 .ii-icon-container svg {
-    width: 100%;
-    height: 100%;
+  width: 100%;
+  height: 100%;
 }
 
 .ii-text-content { 
-    display: flex; 
-    flex-direction: column; 
-    text-align: left; 
+  display: flex; 
+  flex-direction: column; 
+  text-align: left; 
+  min-width: 0;
 }
 
 .ii-item-title {
-    font: normal normal 600 17px/24px 'Poppins', sans-serif;
-    color: #0D0D0D; 
-    margin: 0 0 4px 0;
-    transition: color 0.4s ease;
+  font: normal normal 600 17px/24px 'Poppins', sans-serif;
+  color: #0D0D0D; 
+  margin: 0 0 4px 0;
+  transition: color 0.4s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .ii-list-item.active .ii-item-title { 
-    color: #6111A2; 
+  color: #6111A2; 
 }
 
 .ii-item-desc {
-    font: normal normal 400 14px/20px 'Poppins', sans-serif;
-    color: #444; 
-    margin: 0;
+  font: normal normal 400 14px/20px 'Poppins', sans-serif;
+  color: #444; 
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .ii-right-content { 
-    width: 48%; 
+  width: 48%; 
 }
 
 .ii-video-wrapper {
-    width: 100%; 
-    border-radius: 12px;
-    overflow: hidden; 
-    box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+  width: 100%; 
+  border-radius: 12px;
+  overflow: hidden; 
+  box-shadow: 0 12px 35px rgba(0,0,0,0.15);
 }
 
 .ii-video-thumb { 
-    width: 100%; 
-    aspect-ratio: 16 / 11; 
-    object-fit: cover; 
+  width: 100%; 
+  aspect-ratio: 16 / 11; 
+  object-fit: cover; 
 }
 
 @media (max-width: 992px) {
-    .ii-container {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 30px;
-    }
-    .ii-left-content, .ii-right-content { width: 100%; }
-    .ii-heading { font-size: 32px; line-height: 40px; }
-    .ii-list-wrap { height: 300px; }
-    .ii-video-thumb { aspect-ratio: 16 / 9; }
+  .ii-container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+  }
+  .ii-left-content, .ii-right-content { width: 100%; }
+  .ii-heading { font-size: 32px; line-height: 40px; }
+  .ii-list-wrap { height: 300px; }
+  .ii-video-thumb { aspect-ratio: 16 / 9; }
 }
 
 @media (max-width: 600px) {
-    .ii-section { padding: 40px 0; }
-    .ii-heading { font-size: 26px; line-height: 34px; }
-    .ii-list-item { padding: 0 16px; height: 90px; }
+  .ii-section { padding: 40px 0; }
+  .ii-heading { font-size: 26px; line-height: 34px; }
+  .ii-list-item { 
+    padding: 0 16px; 
+    height: 90px; 
+    min-height: 90px;
+  }
+  .ii-list-wrap { height: 270px; }
+  .ii-item-title { font-size: 15px; }
+  .ii-item-desc { font-size: 13px; line-height: 18px; }
 }

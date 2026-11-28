@@ -1,14 +1,13 @@
 import { useState } from "react";
 import { FiChevronDown, FiMenu } from "react-icons/fi";
 import mastekLogo from "../../assets/images/mastek-logo.png";
-import innextLogo from "../../assets/images/INNEXT-Title (3).png";
 import InnextMegaMenu from "./InnextMegaMenu"; 
 import "./Header.css";
 
 const navItems = [
   { title: "Mastek AI", hasDropdown: true },
   { title: "Services", hasDropdown: true },
-  { title: "INNEXT", hasDropdown: true },
+  { title: "Products", hasDropdown: true },
   { title: "Industries", hasDropdown: true },
   { title: "Insights", hasDropdown: true },
 ];
@@ -40,18 +39,12 @@ function Header() {
                 <div className="nav-link" onClick={() => toggleDropdown(item.title)}>
                   
                  
-                  <span>
-                    {item.title === "INNEXT" ? (
-                      <img src={innextLogo} alt="INNEXT" className="nav-innext-logo" />
-                    ) : (
-                      item.title
-                    )}
-                  </span>
+                  <span>{item.title}</span>
 
                   {item.hasDropdown && <FiChevronDown className="nav-chevron" />}
                 </div>
                 
-                {item.title === "INNEXT" && activeDropdown === "INNEXT" && (
+                {item.title === "Products" && activeDropdown === "Products" && (
                   <InnextMegaMenu />
                 )}
               </li>

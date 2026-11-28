@@ -5,13 +5,15 @@
   top: 72px;
   left: 50%;
   transform: translateX(-50%);
-  width: 1100px;
-  max-width: calc(100vw - 32px);
+  width: 1080px;
+  max-width: calc(100vw - 48px);
+  max-height: calc(100vh - 84px);
+  overflow-y: auto;
+  overflow-x: hidden;
   background: #ffffff;
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
   z-index: 999;
   border-radius: 12px;
-  overflow: hidden;
   box-sizing: border-box;
 }
 
@@ -20,14 +22,15 @@
 }
 
 .mega-left {
-  width: 300px;
+  width: 280px;
   flex-shrink: 0;
-  padding: 28px 32px;
+  padding: 20px 24px;
   background-color: #F8FAFC;
   background-size: cover;
   background-position: bottom right;
   background-repeat: no-repeat;
   display: flex;
+  text-decoration: none;
 }
 
 .mega-left-content {
@@ -40,22 +43,22 @@
 }
 
 .mega-brand-logo {
-  width: 140px;
+  width: 120px;
   height: auto;
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 
 .mega-brand-sub {
-  font: normal normal bold 17px/24px 'Titillium Web';
+  font: normal normal bold 16px/22px 'Titillium Web';
   color: #2D396F;
-  margin: 0 0 10px;
+  margin: 0 0 6px;
   text-align: left;
 }
 
 .mega-desc {
-  font: normal normal normal 13px/20px 'Titillium Web';
+  font: normal normal normal 12.5px/18px 'Titillium Web';
   color: #4a5568;
-  margin: 0 0 16px;
+  margin: 0 0 12px;
   text-align: left;
 }
 
@@ -80,18 +83,124 @@
   white-space: nowrap;
 }
 
+.mega-explore-head {
+  margin: auto 0 0;
+  width: 100%;
+  text-align: left;
+  padding-top: 8px;
+  border-top: 1px solid #E5E7EB;
+  font: normal normal bold 14px/19px 'Titillium Web';
+  color: #2D396F;
+  text-decoration: none;
+}
+
+.mega-explore-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.mega-explore-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.mega-explore-item:hover {
+  background: #ffffff;
+}
+
+.mega-explore-item:hover .mega-explore-arrow {
+  transform: translateX(3px);
+}
+
+.mega-explore-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #9944DE, #6111A2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mega-explore-icon img {
+  width: 12px;
+  height: 12px;
+  filter: brightness(0) invert(1);
+}
+
+.mega-explore-title {
+  flex: 1;
+  min-width: 0;
+  font: normal normal bold 11px/14px 'Titillium Web';
+  color: #2D396F;
+}
+
+.mega-explore-arrow {
+  color: #6B7280;
+  font-size: 12px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.mega-born-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font: normal normal bold 14px/19px 'Titillium Web';
+  color: #6111A2;
+}
+
+.mega-born-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.mega-born-line {
+  flex: 1;
+  height: 1px;
+  background: #E5E7EB;
+  margin-left: 12px;
+}
+
+.mega-featured-head {
+  margin: 0;
+  padding-left: 10px;
+  border-left: 3px solid #6111A2;
+  font: normal normal bold 14px/18px 'Titillium Web';
+  color: #2D396F;
+  text-align: left;
+}
+
+.mega-cta-spark {
+  color: #ffffff;
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
 .mega-right {
   flex: 1;
   min-width: 0;
-  padding: 24px 32px;
+  padding: 18px 24px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
 }
 
 .mega-top-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
 }
 
@@ -103,9 +212,20 @@
   text-decoration: none;
   min-width: 0;
   height: 100%;
-  padding: 10px;
+  position: relative;
+  padding: 6px 10px;
   border-radius: 8px;
   transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.mega-top-card:not(:first-child)::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: 8px;
+  bottom: 8px;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, rgba(97, 17, 162, 0.4), transparent);
 }
 
 .mega-top-card:hover {
@@ -117,33 +237,42 @@
 }
 
 .mega-top-icon {
-  width: 36px;
-  height: 36px;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
   background: #F5F3FF;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
   flex-shrink: 0;
 }
 
-.mega-top-icon img {
-  width: 16px;
-  height: 16px;
+.mega-top-icon {
+  font-size: 18px;
+}
+
+.mega-top-icon.tone-purple {
+  background: #F5F3FF;
+  color: #6111A2;
+}
+
+.mega-top-icon.tone-blue {
+  background: #EAF3FF;
+  color: #2874E6;
 }
 
 .card-title {
-  font: normal normal bold 12px/16px 'Titillium Web';
+  font: normal normal bold 13.5px/18px 'Titillium Web';
   color: #2D396F;
-  margin: 0 0 4px;
+  margin: 0 0 3px;
   text-align: left;
 }
 
 .card-desc {
-  font: normal normal 400 10.5px/15px 'Poppins';
+  font: normal normal 400 11px/16px 'Poppins';
   color: #676767;
-  margin: 0 0 6px;
+  margin: 0 0 4px;
   flex-grow: 1;
   text-align: left;
 }
@@ -151,7 +280,7 @@
 .card-arrow {
   color: #6111A2;
   font-size: 14px;
-  margin-top: 8px;
+  margin-top: auto; 
   transition: transform 0.2s ease;
 }
 
@@ -164,7 +293,7 @@
 .mega-mid-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px 32px;
+  gap: 4px 32px;
   position: relative;
 }
 
@@ -182,11 +311,11 @@
 .mega-mid-card {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
   text-decoration: none;
   min-width: 0;
   height: 100%;
-  padding: 10px 14px;
+  padding: 6px 12px;
   border-radius: 8px;
   transition: background 0.2s ease;
 }
@@ -218,7 +347,6 @@
   background: linear-gradient(135deg, #448FFF, #2874E6);
 }
 
-/* 🟢 FIX: Added custom styles for React Icons */
 .mega-mid-react-icon {
   display: flex;
   align-items: center;
@@ -263,7 +391,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 14px 24px;
+  padding: 10px 20px;
   background: linear-gradient(90deg, #6111A2, #9944DE);
   border-radius: 8px;
   gap: 20px;
@@ -271,6 +399,7 @@
 
 .mega-cta-text {
   text-align: left;
+  flex: 1;
 }
 
 .mega-cta-text h4 {
@@ -297,4 +426,159 @@
   gap: 8px;
   white-space: nowrap;
   flex-shrink: 0;
+}
+
+@media (max-width: 1150px) {
+  .mega-menu-wrapper {
+    width: 95vw;
+  }
+  .mega-top-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 850px) {
+  .mega-menu-wrapper {
+    width: 100vw;
+    max-width: 100%;
+    top: 70px;
+    left: 0;
+    transform: none;
+    border-radius: 0 0 20px 20px;
+    max-height: calc(100dvh - 70px);
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .mega-menu-container {
+    flex-direction: column;
+  }
+
+  .mega-left {
+    width: 100%;
+    padding: 20px; 
+    border-bottom: 1px solid #E2E8F0;
+  }
+  
+  .mega-explore-btn {
+    margin-top: 15px;
+    width: max-content;
+  }
+
+  .mega-right {
+    padding: 24px 20px 120px 20px; 
+    gap: 24px;
+  }
+
+  .mega-top-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 15px;
+    margin: 0 -20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    -webkit-overflow-scrolling: touch;
+    gap: 16px;
+    align-items: stretch; 
+  }
+  
+  .mega-top-grid::-webkit-scrollbar {
+    display: none; 
+  }
+
+  .mega-top-card:not(:first-child)::before {
+    display: none;
+  }
+
+  .mega-top-card {
+    flex: 0 0 75%;
+    height: auto; 
+    scroll-snap-align: center;
+    border: 1px solid #E2E8F0;
+    background: #FFFFFF;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+    padding: 16px;
+  }
+
+  .mega-divider {
+    display: none;
+  }
+
+  .mega-mid-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .mega-mid-grid::before {
+    display: none;
+  }
+
+  .mega-mid-card {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    padding: 20px 10px;
+    background: #F8FAFC;
+    border: 1px solid #EEF2F6;
+    border-radius: 14px;
+    gap: 10px;
+  }
+
+  .mega-mid-icon-wrap {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    margin: 0 auto;
+  }
+
+  .mega-mid-text {
+    align-items: center;
+  }
+
+  .feat-title {
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.3;
+  }
+
+  .feat-desc, .mid-arrow {
+    display: none; 
+  }
+
+  .mega-cta-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 20px;
+    border-radius: 16px;
+    gap: 16px;
+    margin-bottom: env(safe-area-inset-bottom, 20px); 
+  }
+  
+  .mega-cta-text {
+    text-align: center;
+  }
+
+  .mega-cta-spark {
+    display: none;
+  }
+  
+  .mega-cta-text h4 {
+    font-size: 16px;
+  }
+  
+  .mega-cta-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 400px) {
+  .mega-top-card {
+    flex: 0 0 85%;
+  }
 }

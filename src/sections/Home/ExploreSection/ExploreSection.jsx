@@ -21,6 +21,7 @@ import {
   FiDatabase,
   FiCode
 } from "react-icons/fi";
+
 import "./ExploreSection.css";
 
 const exploreItems = [
@@ -82,7 +83,7 @@ const exploreItems = [
     icon: <FiMic />,
     title: "AmbiListen.ai",
     subtitle: "Automate Clinical Documentation",
-    link: "#"
+    link: "/Ambilisten"
   },
   {
     icon: <FiSearch />,

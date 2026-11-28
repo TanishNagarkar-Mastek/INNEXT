@@ -1,5 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
+import { FiArrowRight, FiCode, FiCloud, FiShoppingCart, FiMic, FiSettings } from 'react-icons/fi';
+import { LuShieldCheck, LuCloudCog, LuUsers } from 'react-icons/lu';
 import './ProductsBornInInnext.css';
 
 import aiSdlcNewBg from '../../../assets/images/Products-Pg/aiSdlcNewBg-3.png'; 
@@ -9,50 +11,52 @@ import bgConnected from '../../../assets/images/Products-Pg/bgConnected-1.png';
 const SECTIONS = [
   {
     id: "01",
-    preTitle: "AI IN SDLC",
+    anchor: "ai-sdlc",
+    preTitle: "AI-led productivity platforms",
     title: (H) => <>Accelerate <H>Software Development</H> using AI.</>,
     desc: "Intelligent tools and accelerators that infuse AI across the software development lifecycle — from resolution to delivery.",
     bg: aiSdlcNewBg,
     accent: "purple",
+    variant: "rows",
     offerings: [
-      { name: 'Resolution.AI', sub: 'Accelerate Incident Resolution', link: '#' },
-      { name: 'Response.AI', sub: 'Automate First Response', link: '#' },
-      { name: 'Lighthouse.AI', sub: 'AI Value Across the SDLC', link: '#' },
-      { name: 'QualityOne.AI', sub: 'Test Automation Efficiency', link: '#' },
-      { name: 'Agent Framework', sub: 'Low-Code AI Agent Platform', link: '#' },
-      { name: 'Delivery Hub', sub: 'AI-Powered Delivery Knowledge Hub', link: '#' }
+      { icon: <FiCode />, name: 'AI in SDLC', sub: 'Drive efficiency and faster delivery across the software development lifecycle.', links: [
+        { name: 'LightHouse.AI', link: '#' }, { name: 'Agent framework', link: '#' } ] },
+      { icon: <LuShieldCheck />, name: 'Quality Assurance:', sub: 'From quality engineering and test automation.', links: [
+        { name: 'QualityOne.AI', link: '#' } ] },
+      { icon: <FiCloud />, name: 'Managed services:', sub: 'From ticket resolution to root-cause automation.', links: [
+        { name: 'Resolution.AI', link: '#' }, { name: 'Response.AI', link: '#' } ] }
     ]
   },
   {
     id: "02",
+    anchor: "saas",
     preTitle: "Service as a Software",
     title: (H) => <>Transform <H>Services</H><br /> into Intelligent <br /><H> Software Experiences.</H></>,
     desc: "Cloud-native, secure and scalable SaaS solutions that empower your business to evolve and grow — effortlessly.",
     bg: bgSaas,
     accent: "blue",
+    variant: "rows",
     offerings: [
-      { name: 'EWS', sub: 'Enterprise Workforce Scheduler', link: 'https://www.mastek.com/products/platforms-and-innovation/enterprise-workforce-scheduler/' },
-      { name: 'AmbiListen.ai', sub: 'Automate Clinical Documentation', link: '#' },
-      { name: 'PartsIQ.ai', sub: 'Intelligent Parts Sourcing', link: '#' },
-      { name: 'Lightbeam', sub: 'Optimize Data Cloud Costs', link: 'https://web.lightbeamdatacloud.com/' }, 
-      { name: 'Contact Center', sub: 'AI-Powered Contact Center', link: '#' },
-      { name: 'CRM', sub: 'AI-Powered Sales Platform', link: '#' },
-      { name: 'IAP', sub: 'Intelligent Account Payables', link: '#' },
-      { name: 'Rise', sub: 'Smart Performance Management', link: '#' },
-      { name: 'Talent Genius', sub: 'AI-Powered Recruitment', link: '#' },
-      { name: 'SQLNext.AI', sub: 'AI Powered SQL Queries', link: 'https://sqlnextai.com/' }
+      { icon: <LuCloudCog />, name: 'CRM transformation', sub: 'Replace legacy Microsoft Dynamics with Mastek AI-Native CRM' },
+      { icon: <FiShoppingCart />, name: 'Procure-to-Pay transformation', sub: 'Replace legacy SAP Ariba with AI-Native Procurement Platform: Intelligent Account Payable' },
+      { icon: <LuUsers />, name: 'AI-recruitment transformation', sub: 'Replace legacy ATS with AI-Native hiring solutions: Talent Genius and RISE: PMS' }
     ]
   },
   {
     id: "03",
-    preTitle: "CONNECTED ENTERPRISE",
+    anchor: "connected-enterprise",
+    preTitle: "Domain specific solutions",
     title: (H) => <><H>Connect</H>  People, Processes and Systems for <H>Real-time Impact.</H> </>,
     desc: "Unify systems, data, people and processes to drive intelligent decisions and future-ready enterprises.",
     bg: bgConnected,
     accent: "lavender",
+    variant: "cards",
     offerings: [
-      { name: 'PlantPulse', sub: 'Connected Plant Operations', link: '#' },
-      { name: 'WH360', sub: 'Mobile-First Warehouse Management', link: 'https://www.mastek.com/products/platforms-and-innovation/warehouse360/' }
+      { icon: <FiMic />, name: 'Voice-based AI', links: [
+        { name: 'Ambilisten.AI', link: '/Ambilisten' }, { name: 'Talent Genius', link: '#' }, { name: 'Contact Center', link: '#' } ] },
+      { icon: <FiSettings />, name: 'ERP extensions', links: [
+        { name: 'Enterprise Workforce Scheduler (EWS)', link: 'https://www.mastek.com/products/platforms-and-innovation/enterprise-workforce-scheduler/' },
+        { name: 'Warehouse Management 360 (WH360)', link: 'https://www.mastek.com/products/platforms-and-innovation/warehouse360/' } ] }
     ]
   }
 ];
@@ -89,9 +93,6 @@ const tileVariants = {
   }
 };
 
-// motion.a is needed for the anchor tags to be animatable by Framer Motion
-const MotionAnchor = motion.a;
-
 const SectionItem = ({ data }) => {
   const sectionRef = useRef(null);
   const [isHovered, setIsHovered] = useState(false);
@@ -122,7 +123,7 @@ const SectionItem = ({ data }) => {
   const highlightOpacity = useTransform(sectionScroll, [0.35, 0.55], [0, 1]);
 
   return (
-    <div className="pb-section-pin-spacer" ref={sectionRef}>
+    <div className="pb-section-pin-spacer" id={data.anchor} ref={sectionRef}>
       <div className="pb-section-sticky-wrapper">
         
         <motion.div className="pb-timeline-node" style={{ y: headerY, opacity: headerOpacity }}>
@@ -181,24 +182,38 @@ const SectionItem = ({ data }) => {
 
           <div className="pb-new-card-right">
             <motion.div 
-              className={`pb-right-hover-overlay ${isHovered ? 'active' : ''}`}
+              className={`pb-right-hover-overlay ov-${data.variant} ${isHovered ? 'active' : ''}`}
               variants={containerVariants}
               initial="hidden"
               animate={isHovered ? "visible" : "hidden"}
             >
               {data.offerings.map((item, index) => (
-                // Changed from motion.div to MotionAnchor and added href logic
-                <MotionAnchor 
-                    href={item.link !== '#' ? item.link : undefined}
-                    
-                    className={`pb-offering-tile tile-${data.accent}`} 
-                    key={index}
-                    variants={tileVariants}
-                    whileHover={{ scale: 1.05, y: -3, boxShadow: "0 10px 25px rgba(0,0,0,0.4)" }}
-                  >
-                  <h4 className="pb-tile-name">{item.name}</h4>
-                  <p className="pb-tile-sub">{item.sub}</p>
-                </MotionAnchor>
+                <motion.div
+                  className={`pb-offering-${data.variant} tile-${data.accent}`}
+                  key={index}
+                  variants={tileVariants}
+                  whileHover={{ scale: 1.03, y: -3, boxShadow: "0 10px 25px rgba(0,0,0,0.4)" }}
+                >
+                  <span className="pb-offering-icon">{item.icon}</span>
+                  {item.sub && (
+                    <div className="pb-offering-text">
+                      <h4 className="pb-tile-name">{item.name}</h4>
+                      <p className="pb-tile-sub">{item.sub}</p>
+                    </div>
+                  )}
+                  {data.variant === "cards" && <h4 className="pb-tile-name">{item.name}</h4>}
+                  {item.links && (
+                    <ul className="pb-offering-links">
+                      {item.links.map((l) => (
+                        <li key={l.name}>
+                          <a href={l.link !== '#' ? l.link : undefined}>
+                            {l.name}{data.variant === "rows" && <FiArrowRight />}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </motion.div>
               ))}
             </motion.div>
           </div>

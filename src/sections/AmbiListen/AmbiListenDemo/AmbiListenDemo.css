@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Poppins:wght@400;500;600;700&family=Titillium+Web:wght@600;700;900&display=swap');
+
+.al-demo-section {
+  width: 100%;
+  background-color: #0F1D6A; 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 80px 0;
+  display: flex;
+  align-items: center;
+}
+
+.al-demo-container {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.al-demo-video-col {
+  flex: 1;
+  max-width: 55%;
+}
+
+.al-demo-video-wrapper {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  background-color: #000000;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.al-demo-video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.al-demo-text-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.al-demo-kicker {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #38BDF8; 
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.al-demo-title {
+  font-family: 'Titillium Web', sans-serif;
+  font-weight: 700;
+  font-size: clamp(32px, 3.5vw, 42px);
+  color: #FFFFFF;
+  margin: 0 0 16px 0;
+  line-height: 1.2;
+}
+
+.al-demo-desc {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #E2E8F0;
+  margin: 0 0 32px 0;
+  line-height: 1.6;
+  max-width: 450px;
+}
+
+.al-demo-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  padding: 12px 28px;
+  border: 1px solid #FFFFFF;
+  border-radius: 12px; 
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.al-demo-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+.al-demo-play-icon {
+  font-size: 18px;
+}
+
+@media (max-width: 992px) {
+  .al-demo-container {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 40px;
+  }
+  
+  .al-demo-video-col {
+    max-width: 100%;
+    width: 100%;
+  }
+  
+  .al-demo-text-col {
+    align-items: center;
+  }
+  
+  .al-demo-desc {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .al-demo-section {
+    padding: 60px 0;
+  }
+  
+  .al-demo-title {
+    font-size: 28px;
+  }
+  
+  .al-demo-desc {
+    font-size: 15px;
+  }
+  
+  .al-demo-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

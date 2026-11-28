@@ -1,0 +1,548 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Poppins:wght@400;500;600;700&family=Titillium+Web:wght@600;700;900&display=swap');
+
+.al-hiw-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.al-hiw-top-section {
+  width: 100%;
+  background-color: #F8FAFC;
+  padding: 80px 0;
+}
+
+.al-hiw-container {
+  max-width: 1250px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.al-hiw-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+  gap: 40px;
+}
+
+.al-hiw-header-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.al-hiw-kicker {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #128B93;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.al-hiw-title {
+  font-family: 'Titillium Web', sans-serif;
+  font-weight: 700;
+  font-size: clamp(32px, 4vw, 42px);
+  color: #0F1D6A;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.al-hiw-header-right {
+  flex: 1;
+  max-width: 400px;
+  border-left: 2px solid #E2E8F0;
+  padding-left: 24px;
+}
+
+.al-hiw-header-right p {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  color: #4A5568;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.al-hiw-steps-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.al-hiw-step-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  flex: 1;
+  cursor: default;
+}
+
+.al-hiw-step-num {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #128B93;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.al-hiw-step-card:hover .al-hiw-step-num {
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 6px 12px rgba(18, 139, 147, 0.3);
+}
+
+.al-hiw-step-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.al-hiw-step-content h4 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #0F1D6A;
+  margin: 0 0 6px 0;
+  line-height: 1.4;
+  transition: color 0.3s ease;
+}
+
+.al-hiw-step-card:hover .al-hiw-step-content h4 {
+  color: #128B93;
+}
+
+.al-hiw-step-content p {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  color: #64748B;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.al-hiw-step-arrow {
+  color: #CBD5E1;
+  font-size: 18px;
+  padding-top: 6px;
+  flex-shrink: 0;
+}
+
+.al-hiw-cta-banner {
+  width: 100%;
+  background: linear-gradient(135deg, #0F1D6A 0%, #0052CC 100%);
+  padding: 40px 0;
+}
+
+.al-cta-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.al-cta-text {
+  font-family: 'Titillium Web', sans-serif;
+  font-weight: 600;
+  font-size: clamp(20px, 2.5vw, 24px);
+  color: #FFFFFF;
+  margin: 0;
+  line-height: 1.3;
+  flex: 1;
+}
+
+.al-cta-btn {
+  background-color: #FFFFFF;
+  color: #0F1D6A;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px; 
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.al-cta-btn:hover {
+  background-color: #F8FAFC;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.al-cta-btn-icon {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.al-cta-btn:hover .al-cta-btn-icon {
+  transform: translateX(4px);
+}
+
+.al-cta-divider {
+  width: 1px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.al-cta-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.al-cta-contact span {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.al-cta-contact a {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  color: #FFFFFF;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.3s ease;
+}
+
+.al-cta-contact a:hover {
+  color: #38BDF8;
+}
+
+.al-link-icon {
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+.al-cta-contact a:hover .al-link-icon {
+  transform: translateX(4px);
+}
+
+.al-hiw-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: 999999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  animation: alFadeIn 0.3s ease forwards;
+}
+
+@keyframes alFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.al-hiw-modal-content {
+  background: #FFFFFF;
+  width: 100%;
+  max-width: 540px;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  animation: alSlideUp 0.4s ease forwards;
+  box-sizing: border-box;
+}
+
+@keyframes alSlideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.al-hiw-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.al-hiw-modal-header-left {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.al-hiw-modal-icon-wrapper {
+  width: 50px;
+  height: 50px;
+  background-color: #F3E8FF;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #6111A2;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.al-hiw-modal-title {
+  font-family: 'Titillium Web', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  color: #111827;
+  margin: 0 0 4px 0;
+}
+
+.al-hiw-modal-subtitle {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 14px;
+  color: #6B7280;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.al-hiw-modal-close {
+  background: transparent;
+  border: none;
+  color: #9CA3AF;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.al-hiw-modal-close:hover {
+  color: #111827;
+}
+
+.al-hiw-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.al-hiw-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.al-hiw-form-group label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.al-hiw-req {
+  color: #EF4444;
+}
+
+.al-hiw-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  padding: 12px 16px;
+  background: #FFFFFF;
+  transition: all 0.2s;
+}
+
+.al-hiw-input-wrapper:focus-within {
+  border-color: #6111A2;
+  box-shadow: 0 0 0 3px rgba(97, 17, 162, 0.1);
+}
+
+.al-hiw-input-icon {
+  color: #6111A2;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.al-hiw-input-wrapper input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 15px;
+  color: #111827;
+}
+
+.al-hiw-input-wrapper input::placeholder {
+  color: #9CA3AF;
+}
+
+.al-hiw-modal-note {
+  background-color: #F9FAFB;
+  border: 1px solid #F3F4F6;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.al-hiw-modal-note p {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 13px;
+  color: #4B5563;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.al-hiw-modal-note strong {
+  color: #111827;
+  font-weight: 600;
+}
+
+.al-hiw-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #E5E7EB;
+}
+
+.al-hiw-btn-cancel {
+  background: #FFFFFF;
+  border: 1px solid #D1D5DB;
+  color: #374151;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.al-hiw-btn-cancel:hover {
+  background: #F3F4F6;
+  color: #111827;
+}
+
+.al-hiw-btn-submit {
+  background: #6111A2;
+  border: none;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+.al-hiw-btn-submit:hover {
+  background: #4C0D82;
+}
+
+.al-hiw-submit-arrow {
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+
+.al-hiw-btn-submit:hover .al-hiw-submit-arrow {
+  transform: translateX(3px);
+}
+
+@media (max-width: 992px) {
+  .al-hiw-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .al-hiw-header-right {
+    border-left: none;
+    padding-left: 0;
+    max-width: 100%;
+  }
+  .al-hiw-steps-row {
+    flex-wrap: wrap;
+    gap: 30px 16px;
+  }
+  .al-hiw-step-card {
+    min-width: 40%;
+  }
+  .al-hiw-step-arrow {
+    display: none;
+  }
+  .al-cta-flex {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+  .al-cta-text {
+    min-width: 100%;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .al-hiw-top-section {
+    padding: 60px 0;
+  }
+  .al-hiw-step-card {
+    min-width: 100%;
+  }
+  .al-hiw-cta-banner {
+    padding: 30px 0;
+  }
+  .al-cta-flex {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .al-cta-text {
+    font-size: 22px;
+  }
+  .al-cta-divider {
+    display: none;
+  }
+  .al-cta-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .al-hiw-modal-content {
+    padding: 24px 20px;
+  }
+  .al-hiw-modal-header-left {
+    gap: 12px;
+  }
+  .al-hiw-modal-icon-wrapper {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+  .al-hiw-modal-title {
+    font-size: 20px;
+  }
+  .al-hiw-modal-actions {
+    flex-direction: column-reverse;
+    gap: 12px;
+  }
+  .al-hiw-btn-cancel, .al-hiw-btn-submit {
+    width: 100%;
+    justify-content: center;
+  }
+}

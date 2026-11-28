@@ -70,10 +70,7 @@ const TechFocusAreas = () => {
                 <h3 className="tfa-card-title">{item.title}</h3>
                 <p className="tfa-card-desc">{item.description}</p>
                 
-                {/* EXPLORE Button (Hidden by default, shown on hover) */}
-                <div className="tfa-explore-btn">
-                  EXPLORE <FiArrowRight className="tfa-explore-icon" />
-                </div>
+               
               </div>
 
             </div>

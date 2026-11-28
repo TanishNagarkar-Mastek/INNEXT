@@ -1,4 +1,5 @@
-import { FiArrowRight, FiCalendar, FiTruck, FiDatabase, FiCode } from "react-icons/fi";
+import { FiArrowRight, FiCalendar, FiTruck, FiDatabase, FiCode, FiCpu, FiCloud, FiTarget } from "react-icons/fi";
+import { HiOutlineSparkles } from "react-icons/hi2";
 import "./InnextMegaMenu.css";
 import { Link } from "react-router-dom"; 
 
@@ -11,15 +12,21 @@ import venturesIcon from "../../assets/icons/header/ventures-icon.svg";
 import leftBg from "../../assets/icons/header/mega-menu-bg.png"; 
 import innextLogo from "../../assets/images/INNEXT-Title (3).png";
 
-const topLinks = [
-  { icon: prodIcon, title: "Products Born in INNEXT", desc: "Innovative products built for impact across industries.", link: "/products-born-in-innext" },
-  { icon: connectedIcon, title: "Connected Enterprise Services", desc: "Innovative products built for impact across industries.", link: "/connected-enterprise" },
-  { icon: deepBlueIcon, title: "Project Deep Blue", desc: "Solve real world business problems with AI-powered solutions.", link: "/project-deep-blue" },
-  { icon: ipIcon, title: "IP & Patents", desc: "Protect, manage and maximise your intellectual property.", link: "/ip-governance" },
-  { icon: venturesIcon, title: "Ventures", desc: "Invest in ideas that shape tomorrow.", link: "/ventures" },
+const exploreLinks = [
+  { icon: connectedIcon, title: "Connected Enterprise Services", link: "/connected-enterprise" },
+  { icon: deepBlueIcon, title: "Project Deep Blue", link: "/project-deep-blue" },
+  { icon: ipIcon, title: "IP & Patents", link: "/ip-governance" },
+  { icon: venturesIcon, title: "Ventures", link: "/ventures" },
 ];
 
-// 🟢 FIX: Replaced with our 4 specific offerings & React Icons
+const PRODUCTS_PAGE = "/products-born-in-innext";
+
+const productCategories = [
+  { icon: <FiCpu />, tone: "purple", title: "AI led productivity platform", desc: "Accelerate productivity with AI-powered platforms, copilots and intelligent automation.", link: `${PRODUCTS_PAGE}#ai-sdlc` },
+  { icon: <FiCloud />, tone: "blue", title: "Service as a software", desc: "Flexible, scalable digital services delivered as software for faster outcomes.", link: `${PRODUCTS_PAGE}#saas` },
+  { icon: <FiTarget />, tone: "purple", title: "Domain specific solutions", desc: "Industry-focused solutions designed to solve unique business challenges and drive measurable impact.", link: `${PRODUCTS_PAGE}#connected-enterprise` },
+];
+
 const midFeatures = [
   { 
     icon: <FiCalendar />, 
@@ -53,7 +60,7 @@ const midFeatures = [
 
 export default function InnextMegaMenu() {
   return (
-    <div className="mega-menu-wrapper">
+    <div className="mega-menu-wrapper" data-lenis-prevent="true">
       <div className="mega-menu-container">
         <div className="mega-left" style={{ backgroundImage: `url(${leftBg})` }}>
           <div className="mega-left-content">
@@ -62,23 +69,36 @@ export default function InnextMegaMenu() {
             <p className="mega-desc">
               Where We <span>INNOVATE</span> The <span>NEXT</span> Generation Of Transformative Solutions For Enterprises.
             </p>
-            
-            <Link to="/products-born-in-innext" className="mega-explore-btn">
-              EXPLORE INNEXT <FiArrowRight />
-            </Link>
 
+            <h4 className="mega-explore-head">Explore more</h4>
+            <div className="mega-explore-list">
+              {exploreLinks.map((link, idx) => (
+                <Link to={link.link} className="mega-explore-item" key={idx}>
+                  <span className="mega-explore-icon">
+                    <img src={link.icon} alt="" />
+                  </span>
+                  <span className="mega-explore-title">{link.title}</span>
+                  <FiArrowRight className="mega-explore-arrow" />
+                </Link>
+              ))}
+            </div>
           </div>
         </div>
 
         <div className="mega-right">
+          <Link to={PRODUCTS_PAGE} className="mega-born-link">
+            <img src={prodIcon} alt="" className="mega-born-icon" />
+            <span>Products born in INNEXT</span>
+            <FiArrowRight />
+            <span className="mega-born-line"></span>
+          </Link>
+
           <div className="mega-top-grid">
-            {topLinks.map((link, idx) => (
-              <Link to={link.link} className="mega-top-card" key={idx}>
-                <div className="mega-top-icon">
-                  <img src={link.icon} alt={link.title} />
-                </div>
-                <h4 className="card-title">{link.title}</h4>
-                <p className="card-desc">{link.desc}</p>
+            {productCategories.map((cat, idx) => (
+              <Link to={cat.link} className="mega-top-card" key={idx}>
+                <div className={`mega-top-icon tone-${cat.tone}`}>{cat.icon}</div>
+                <h4 className="card-title">{cat.title}</h4>
+                <p className="card-desc">{cat.desc}</p>
                 <FiArrowRight className="card-arrow" />
               </Link>
             ))}
@@ -86,9 +106,10 @@ export default function InnextMegaMenu() {
 
           <div className="mega-divider"></div>
 
+          <h4 className="mega-featured-head">Featured products</h4>
+
           <div className="mega-mid-grid">
             {midFeatures.map((feat, idx) => (
-              // 🟢 FIX: Used standard <a> tag with target="_self" for external URLs
               <a href={feat.link} target="_self" className="mega-mid-card" key={idx}>
                 <div className={`mega-mid-icon-wrap ${feat.gradient === "blue" ? "icon-blue" : "icon-purple"}`}>
                   <div className="mega-mid-react-icon">
@@ -105,6 +126,7 @@ export default function InnextMegaMenu() {
           </div>
 
           <div className="mega-cta-banner">
+            <HiOutlineSparkles className="mega-cta-spark" />
             <div className="mega-cta-text">
               <h4>Explore partnership with INNEXT?</h4>
               <p>Let’s co-create the future of your enterprise.</p>
