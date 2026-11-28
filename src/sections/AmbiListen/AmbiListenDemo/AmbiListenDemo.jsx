@@ -2,7 +2,7 @@ import React from 'react';
 import './AmbiListenDemo.css';
 import { FiPlay } from 'react-icons/fi';
 import demoBg from '../../../assets/images/Ambilisten/Ambilisten-demo-bg.png';
-import demoVideo from '../../../assets/videos/ambilisten-demo.mp4';
+import demoVideo from '../../../assets/videos/ambilisten-demo-compressed.mp4';
 
 const AmbiListenDemo = () => {
   return (
